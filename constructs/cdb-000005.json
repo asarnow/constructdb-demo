@@ -5,6 +5,9 @@
   "name": "Umbraline channel subunit — pMAL-c5X mCherry variant",
   "colloquialName": "UMB-1-pMALc5X",
   "collection": "membrane-transporters",
+  "location": {
+    "position": "A17"
+  },
   "vector": "pMAL-c5X",
   "resistance": "Spec",
   "tags": "mCherry",
