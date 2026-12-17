@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000057",
+  "schemaVersion": 4,
+  "id": "AS05",
+  "name": "Odaline VHH-like scaffold — pcDNA3.1 mCherry variant",
+  "colloquialName": "ODL-VHH-pcDNA31",
+  "collection": "antibody-scaffolds",
+  "vector": "pcDNA3.1",
+  "resistance": "Kan",
+  "tags": "mCherry",
+  "codonOpt": "Human",
+  "description": "Odaline VHH-like scaffold subcloned into pcDNA3.1 with a C-terminal GGSGGS-mCherry tag.",
+  "geneFeatures": "Odaline VHH-like scaffold, mCherry tag, GGSGGS linker.",
+  "orderedBy": "Lab Manager",
+  "orderNumber": "DEMO-000053-B",
+  "sequences": {
+    "aaSequence": "MRNCQEHCTVCLSVTNSIPEWYATLTRWKEVDEQQFTQSNFQCVWGTAMFMCGKVQFHTRLFMFMHLHCVSKYPKWHRECLGNCWHGQAQWNEFQVYVIFPYKQFCIVCYFMVPNHSGQTWLLCQFWRLGKETCVKDTARCIVTSMAGYGDETKYIQWSYSQYLIWTNTVCIHYERCRWTIEQKESDHGQTFYLCKWICVRRARVAGIFRPWHWYEAKYFQYDQHLIMTDMYSSHPKWCVVRLNTPWWSTFEVHRMVNKLCARCPNHELVDKSATNVNEMCQDKMSDFWWCQNETPFGCTIRYTEHMYRIDSNDSFMPETIQTMDCRWLHHSGGSGGSGSHHHHHH*"
+  }
+}

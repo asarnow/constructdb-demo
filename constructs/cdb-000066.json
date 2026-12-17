@@ -1,0 +1,16 @@
+{
+  "uid": "cdb-000066",
+  "schemaVersion": 4,
+  "id": "AS09",
+  "name": "Marsalin nanobody scaffold — pMAL-c5X GFP variant",
+  "colloquialName": "MRS-NB-pMALc5X",
+  "collection": "antibody-scaffolds",
+  "vector": "pMAL-c5X",
+  "resistance": "Amp",
+  "tags": "GFP",
+  "codonOpt": "E. coli",
+  "description": "Marsalin nanobody scaffold subcloned into pMAL-c5X with a C-terminal GGSGGSGGS-GFP tag.",
+  "geneFeatures": "Marsalin nanobody scaffold, GFP tag, GGSGGSGGS linker.",
+  "orderedBy": "Summer Intern",
+  "orderNumber": "DEMO-000061-J"
+}

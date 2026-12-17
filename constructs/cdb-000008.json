@@ -1,0 +1,16 @@
+{
+  "uid": "cdb-000008",
+  "schemaVersion": 4,
+  "id": "RE02",
+  "name": "Nectivin receptor ectodomain — pFastBac1 HA variant",
+  "colloquialName": "NCT-ECD-pFastBac1",
+  "collection": "receptor-ectodomains",
+  "vector": "pFastBac1",
+  "resistance": "Cm",
+  "tags": "HA",
+  "codonOpt": "Insect",
+  "description": "Nectivin receptor ectodomain subcloned into pFastBac1 with a C-terminal GGSGGSGGS-HA tag.",
+  "geneFeatures": "Nectivin receptor ectodomain, HA tag, GGSGGSGGS linker.",
+  "orderedBy": "Postdoc B",
+  "orderNumber": "DEMO-000008-I"
+}

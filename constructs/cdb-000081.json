@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000081",
+  "schemaVersion": 4,
+  "id": "RE24",
+  "name": "Milovex receptor decoy — pcDNA3.1 His6 variant",
+  "colloquialName": "MLV-DEC-pcDNA31",
+  "collection": "receptor-ectodomains",
+  "vector": "pcDNA3.1",
+  "resistance": "Cm",
+  "tags": "His6",
+  "codonOpt": "Human",
+  "description": "Milovex receptor decoy subcloned into pcDNA3.1 with a C-terminal GGS-His6 tag.",
+  "geneFeatures": "Milovex receptor decoy, His6 tag, GGS linker.",
+  "orderedBy": "Postdoc A",
+  "orderNumber": "DEMO-000076-Y",
+  "sequences": {
+    "aaSequence": "MHMFCMFRNRFKPLGIFTTELMLNLDMVSACLVNIHVKSPIHDQCWCNNNYRCFKPIQKGVPNTPTAKSHQRGWCDVDPFSEQQSARCCKAAEFDIRFMTHWSRLLPSCAIVTSHPGESPFVIWPRSFPVKKHFTLTKEDQFVWLMGGSGSHHHHHH*"
+  }
+}

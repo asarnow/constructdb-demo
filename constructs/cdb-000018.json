@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000018",
+  "schemaVersion": 4,
+  "id": "RE04",
+  "name": "Vestigo nanocage scaffold I3-09 — pcDNA3.1 GST variant",
+  "colloquialName": "VST-I309-pcDNA31",
+  "collection": "receptor-ectodomains",
+  "vector": "pcDNA3.1",
+  "resistance": "Amp",
+  "tags": "GST",
+  "codonOpt": "Human",
+  "description": "Vestigo nanocage scaffold I3-09 subcloned into pcDNA3.1 with a C-terminal GGSGGS-GST tag.",
+  "geneFeatures": "Vestigo nanocage scaffold I3-09, GST tag, GGSGGS linker.",
+  "orderedBy": "Grad Student A",
+  "orderNumber": "DEMO-000017-R",
+  "sequences": {
+    "aaSequence": "MEATAEPQWFICHPWPHSHLVCVECCYQKWHGCNHEISFGVLQNMMNVLRMDCVNHKVIVIQYDDMMIMAHLNVITGQKHGAINQDKCRYTTFDANPVAREPHRISYVGAVMRCDKQHYYIVNCCEPSIFDMINQARLRIHDWPMHWKERNKSNTQEGRDPDMEIKKCQLYIVGEFIPVREEGYTQVDYIKSCLPSNMTVLIRCEIPHWKAYAQVFCNGWICHHVDNYKYALGYILGFIKARKMCEKPIQGGSGSHHHHHHHH*"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000056",
+  "schemaVersion": 4,
+  "id": "AS04",
+  "name": "Odaline VHH-like scaffold — pMAL-c5X GST variant",
+  "colloquialName": "ODL-VHH-pMALc5X",
+  "collection": "antibody-scaffolds",
+  "vector": "pMAL-c5X",
+  "resistance": "Amp",
+  "tags": "GST",
+  "codonOpt": "E. coli",
+  "description": "Odaline VHH-like scaffold subcloned into pMAL-c5X with a C-terminal GGSGGSGGS-GST tag.",
+  "geneFeatures": "Odaline VHH-like scaffold, GST tag, GGSGGSGGS linker.",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000052-A",
+  "sequences": {
+    "aaSequence": "MTKREHQNEPQETYEQFECFSMVTDMGVICMYDITTRPHMVKANQNIMPQVLTDYCKTTYYNGHAYMDFYCNCDWKWCFKCPTIPANSENANYGWCNKNWLNDHMQCPQAGSACDSQRPENYGVHMKKVISWLIMWGGSGGSGGSGSHHHHHH*"
+  }
+}

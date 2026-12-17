@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000003",
+  "schemaVersion": 4,
+  "id": "MT03",
+  "name": "Zephyrin transporter ZT-3 — pGEX-4T-1 FLAG variant",
+  "colloquialName": "ZT-3-pGEX4T1",
+  "collection": "membrane-transporters",
+  "location": {
+    "position": "D1"
+  },
+  "vector": "pGEX-4T-1",
+  "resistance": "Amp",
+  "tags": "FLAG",
+  "codonOpt": "E. coli",
+  "description": "Zephyrin transporter ZT-3 subcloned into pGEX-4T-1 with a C-terminal GGSGGSGGS-FLAG tag.",
+  "geneFeatures": "Zephyrin transporter ZT-3, FLAG tag, GGSGGSGGS linker.",
+  "orderedBy": "Lab Manager",
+  "orderNumber": "DEMO-000003-D"
+}

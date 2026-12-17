@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000049",
+  "schemaVersion": 4,
+  "id": "EZ17",
+  "name": "Kinemogen motor domain — pET28a FLAG variant",
+  "colloquialName": "KNG-MOT-pET28a",
+  "collection": "enzyme-engineering",
+  "vector": "pET28a",
+  "resistance": "Kan",
+  "tags": "FLAG",
+  "codonOpt": "E. coli",
+  "description": "Kinemogen motor domain subcloned into pET28a with a C-terminal GGSGGSGGS-FLAG tag.",
+  "geneFeatures": "Kinemogen motor domain, FLAG tag, GGSGGSGGS linker.",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000046-U",
+  "sequences": {
+    "aaSequence": "MGSIYFKDLSSKPQISYSEKMISVHATVDFYITYVEADRSYWLLIQKMQRNRVIHLWMEWWTAVHQPQWATMSVAPLDVGCEIFWQPAMHCTNKYNYAGDLIRGEKWPKNLNLTMWHAIDPFSHHPWMNPDAIRDRHSILLQSDARHTRYGKGWKNVARSQVNQDLNQYLPQHCIIENEQFRFFITTEASHWMAMAQEPIYCQCHNVGIHPTVVAGIMSSRGNFACHSWDQYVSEPASAAWTLSCIGATHLTAQWMEDNGPQCSRFEWNINDDEVRLQCSYNVDSHGNCNTELPDYWQGGCGTYYGTTQSWILDGLQHAYFVRDYFDQKRTKGGSGGSGGSGSHHHHHH*"
+  }
+}

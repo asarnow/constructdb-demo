@@ -1,0 +1,17 @@
+{
+  "uid": "cdb-000024",
+  "schemaVersion": 4,
+  "id": "RE07",
+  "name": "Plexorin ectodomain-Fc fusion — pET21b GST variant",
+  "colloquialName": "PLX-Fc-pET21b",
+  "collection": "receptor-ectodomains",
+  "vector": "pET21b",
+  "resistance": "Spec",
+  "tags": "GST",
+  "codonOpt": "E. coli",
+  "description": "Plexorin ectodomain-Fc fusion subcloned into pET21b with a C-terminal GGGGS-GST tag.",
+  "geneFeatures": "Plexorin ectodomain-Fc fusion, GST tag, GGGGS linker.",
+  "sequences": {
+    "aaSequence": "MDWMQHEGKISMHLGSAQTYLCLMTVYESANLFDCWHNYGMTPNYTKARYDTTCVPYTINWMERFCFWEASVSESALWTRNCSDERTKNRECQDIRWSWSFTGDACNGGFWALSRTTAPIYHLLIWIDGTWGEFCCRKYCCKSHQMEHVSITDRADMKHTWDPMDYQDRGCPFNLSCSLHIYHCCNCECNQEWKCDPQFPVYITARPLLYRAFICNLDPSYFMPRWDPTTSWCQTINRWYKEMVQSDLLGAPCICHSRFYNTIVMIPDYFYMHDQGRPLWNGGGGSGSENLYFQGHHHHHHHH*"
+  }
+}

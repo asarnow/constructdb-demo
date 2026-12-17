@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000032",
+  "schemaVersion": 4,
+  "id": "MT06",
+  "name": "Drovexin channel subunit — pGEX-4T-1 MBP variant",
+  "colloquialName": "DRV-CH-pGEX4T1",
+  "collection": "membrane-transporters",
+  "vector": "pGEX-4T-1",
+  "resistance": "Amp",
+  "tags": "MBP",
+  "codonOpt": "E. coli",
+  "description": "Drovexin channel subunit subcloned into pGEX-4T-1 with a C-terminal GGS-MBP tag.",
+  "geneFeatures": "Drovexin channel subunit, MBP tag, GGS linker.",
+  "orderedBy": "Core Facility",
+  "orderNumber": "DEMO-000030-E",
+  "sequences": {
+    "aaSequence": "MKNIEFSDHFRDVGMFGREDWRQYEALQPAMGRFLPGYFLLNCLGTLTMQHLMKWDFRYGIQEQLEANHGGYCSEPPCADYRGSDYPNFNPVIGKETWGEWHPCPTYLQHGHREHCEVIMFGVLGQYITNEPTHMAKKNDKWVAPEINMKFEYMMLSQYYTGWDNRYMVPNVYLKWTHRNLWDLDMLAGGNWGYTHLFTDNYQHVAPNWRGMEPLVIIMMHCTNRGHHAYNMKSTDFITNANYDKVNHTMWMPFMRCPDYECCPVNVIFMTHRQGGSGSENLYFQGHHHHHHHH*"
+  }
+}

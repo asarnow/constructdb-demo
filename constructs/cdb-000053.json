@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000053",
+  "schemaVersion": 4,
+  "id": "RE18",
+  "name": "Trepalin surface antigen — pcDNA3.1 GFP variant",
+  "colloquialName": "TRP-SA-pcDNA31",
+  "collection": "receptor-ectodomains",
+  "vector": "pcDNA3.1",
+  "resistance": "Kan",
+  "tags": "GFP",
+  "codonOpt": "Human",
+  "description": "Trepalin surface antigen subcloned into pcDNA3.1 with a C-terminal GGS-GFP tag.",
+  "geneFeatures": "Trepalin surface antigen, GFP tag, GGS linker.",
+  "orderedBy": "Postdoc B",
+  "orderNumber": "DEMO-000049-X",
+  "sequences": {
+    "aaSequence": "MQGICFGDMYRNAALHDCSHQSYRKDPARRVRPVVFRNVFHTVLMQDWNICPFEPDAAFLCAIIWCHWIICKGHNVRCDKIRHVFMCAPPCIWPTRYCHKNLHVHGYTNAQFDFVLKIYCQWDAMAKQSMWTVQYNQDFDQGQTDEWNVYTENWHEEFKYDVGCAYTYCHPSWQKPLILNHCGDNGSQLILNNKHDRGFAAFMWDVPEQSRKDRWKVGRDKDVRIVLQVYYPSGWADNRVHPNKGFLKDSEMISYIASWWLPCAGIFWSCPSAQEPNMKWTTSYHMCMGGLNKHISGKYQAIYSGGSGSHHHHHH*"
+  }
+}

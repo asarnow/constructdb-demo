@@ -1,0 +1,20 @@
+{
+  "uid": "cdb-000077",
+  "schemaVersion": 4,
+  "id": "EZ21",
+  "name": "Ashvara kinase-like domain — pFastBac1 mCherry variant",
+  "colloquialName": "ASH-KIN-pFastBac1",
+  "collection": "enzyme-engineering",
+  "vector": "pFastBac1",
+  "resistance": "Spec",
+  "tags": "mCherry",
+  "codonOpt": "Insect",
+  "description": "Ashvara kinase-like domain subcloned into pFastBac1 with a C-terminal GGS-mCherry tag.",
+  "geneFeatures": "Ashvara kinase-like domain, mCherry tag, GGS linker.",
+  "notes": "Re-streaked from demo stock; sequence-verified (synthetic record).",
+  "orderedBy": "Grad Student A",
+  "orderNumber": "DEMO-000072-U",
+  "sequences": {
+    "aaSequence": "MNRPTGRIWSKDRAYQFRSPTWQELGPGWIAEMGFWLLPDSCYMRSDLHEPHQMKVLFALYSAEMGSDKWWYNLYTQLTTCTDCMLRLRLAHHQEYYNANHARHFAVLQTSVHFDSTILCYNILAFWEETAKHEWDNWHAGCQIQYDQSSVQTWCENIKPIPDFICFIVNAKFCMWFRVVCFLIGHRDGLFENVWLKAINNATPTLHNFWNSHVEHGANGKHSVYSFFTPTRIGVKPYCAWCEGENRCAYWRYTPNWFLGDQKQPDQLDQRLVGGSGSHHHHHH*"
+  }
+}

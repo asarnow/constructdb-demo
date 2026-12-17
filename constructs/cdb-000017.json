@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000017",
+  "schemaVersion": 4,
+  "id": "EZ08",
+  "name": "Solenon kinase domain — pFastBac1 FLAG variant",
+  "colloquialName": "SLN-KIN-pFastBac1",
+  "collection": "enzyme-engineering",
+  "vector": "pFastBac1",
+  "resistance": "Spec",
+  "tags": "FLAG",
+  "codonOpt": "Insect",
+  "description": "Solenon kinase domain subcloned into pFastBac1 with a C-terminal GGSGGS-FLAG tag.",
+  "geneFeatures": "Solenon kinase domain, FLAG tag, GGSGGS linker.",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000016-Q",
+  "sequences": {
+    "aaSequence": "MKEHVFWPENESCNPTIKSEHFSKQPYETWPWGGESDLNIEEHVYIHVRYKGGRGEHIYDKWMPYNHMCSADQSVTTWDGCHTWTNKTTMCCNKWKGLMSFCHTEDFVLRLNKKPMPIGSHQWATGAVALVIVISLHRLWIVMRTAWPAWMIAPVREEEIKQTKPPVNIPWSTNVYHIGYVPNHVDVLRGVNARALNMFFNCIWAYKWSGRIMRHLKHAPPGWCRRCDLSIEEGGSGSHHHHHHHH*"
+  }
+}

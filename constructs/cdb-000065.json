@@ -1,0 +1,14 @@
+{
+  "uid": "cdb-000065",
+  "schemaVersion": 4,
+  "id": "AS08",
+  "name": "Marsalin nanobody scaffold — pGEX-4T-1 FLAG variant",
+  "colloquialName": "MRS-NB-pGEX4T1",
+  "collection": "antibody-scaffolds",
+  "vector": "pGEX-4T-1",
+  "resistance": "Cm",
+  "tags": "FLAG",
+  "codonOpt": "E. coli",
+  "description": "Marsalin nanobody scaffold subcloned into pGEX-4T-1 with a C-terminal GGS-FLAG tag.",
+  "geneFeatures": "Marsalin nanobody scaffold, FLAG tag, GGS linker."
+}

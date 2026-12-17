@@ -1,0 +1,17 @@
+{
+  "uid": "cdb-000074",
+  "schemaVersion": 4,
+  "id": "MT13",
+  "name": "Velantine transporter — pET28a MBP variant",
+  "colloquialName": "VLN-TR-pET28a",
+  "collection": "membrane-transporters",
+  "vector": "pET28a",
+  "resistance": "Spec",
+  "tags": "MBP",
+  "codonOpt": "E. coli",
+  "description": "Velantine transporter subcloned into pET28a with a C-terminal GGSGGS-MBP tag.",
+  "geneFeatures": "Velantine transporter, MBP tag, GGSGGS linker.",
+  "snapgeneNotes": "SnapGene map regenerated for the demo (synthetic).",
+  "orderedBy": "Postdoc A",
+  "orderNumber": "DEMO-000069-R"
+}

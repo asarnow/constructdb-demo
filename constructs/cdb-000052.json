@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000052",
+  "schemaVersion": 4,
+  "id": "RE17",
+  "name": "Trepalin surface antigen — pMAL-c5X Myc variant",
+  "colloquialName": "TRP-SA-pMALc5X",
+  "collection": "receptor-ectodomains",
+  "vector": "pMAL-c5X",
+  "resistance": "Spec",
+  "tags": "Myc",
+  "codonOpt": "E. coli",
+  "description": "Trepalin surface antigen subcloned into pMAL-c5X with a C-terminal GGSGGS-Myc tag.",
+  "geneFeatures": "Trepalin surface antigen, Myc tag, GGSGGS linker.",
+  "orderedBy": "Lab Manager",
+  "orderNumber": "DEMO-000048-W",
+  "sequences": {
+    "aaSequence": "MNHSNVGDVYCFNVNCTMRYFSIKYLDTGLNQVGLYMHKDSFMLVFDSYWWSIGAYDYHRQETSDRDNSTFHAVNHTRHLSNIIYLDPVNTATWDGAFCKPGMHYNNKINACCESPFWGMEPEQDACCKRARVTHLVDSMYPMVGAYWPWFKHLNMNFWAYDNELKHCDTDHADKQFLLVKKCHVYWYVRPDKHMNGNFPIDMFFYVYRIHPVTMQVACFANKPNGSQNDMCVVSAFLYYIRRRICMHGKMMYPKFESILPAWARHMFNENMHRSMDTNTAPGAHPHLGGSGGSGSHHHHHH*"
+  }
+}

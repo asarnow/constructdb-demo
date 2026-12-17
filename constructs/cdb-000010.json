@@ -1,0 +1,20 @@
+{
+  "uid": "cdb-000010",
+  "schemaVersion": 4,
+  "id": "EZ01",
+  "name": "Bregmase reductase variant 7 — pcDNA3.1 FLAG variant",
+  "colloquialName": "BRG-RDX7-pcDNA31",
+  "collection": "enzyme-engineering",
+  "vector": "pcDNA3.1",
+  "resistance": "Cm",
+  "tags": "FLAG",
+  "codonOpt": "Human",
+  "description": "Bregmase reductase variant 7 subcloned into pcDNA3.1 with a C-terminal GGS-FLAG tag.",
+  "geneFeatures": "Bregmase reductase variant 7, FLAG tag, GGS linker.",
+  "snapgeneNotes": "SnapGene map regenerated for the demo (synthetic).",
+  "orderedBy": "Core Facility",
+  "orderNumber": "DEMO-000010-K",
+  "sequences": {
+    "aaSequence": "MTMSNDKICKGTAFVGREECQPMYADTLNAARLTMKGCMAEHYPHGIAAAHVPLSWASMMKPLIISVRDFDHEPDDDAQFIYYMVKAEYKGLPGAYMSVNVATVQYFTCKHCSVWKRHRCMQQLHDPFEYQVGCKEVSKMHCLKPSMDSDKIANETLKWCMIPCSNMQVMNGMMRFFWMLDKQDYHIVHRSGWVEYVLGISGAAYMRHPDMHTLRSWDCPPNMAGLEWHVRHKLYMGRIMFSGHGMQYPRKDWHLYFLKWTGDDIGEKNFVKFFDNVFGGSGSENLYFQGHHHHHHHH*"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000072",
+  "schemaVersion": 4,
+  "id": "AS12",
+  "name": "Sculpin binding domain — pET28a HA variant",
+  "colloquialName": "SCP-BD-pET28a",
+  "collection": "antibody-scaffolds",
+  "vector": "pET28a",
+  "resistance": "Amp",
+  "tags": "HA",
+  "codonOpt": "E. coli",
+  "description": "Sculpin binding domain subcloned into pET28a with a C-terminal GGSGGS-HA tag.",
+  "geneFeatures": "Sculpin binding domain, HA tag, GGSGGS linker.",
+  "orderedBy": "Rotation Student",
+  "orderNumber": "DEMO-000067-P",
+  "sequences": {
+    "aaSequence": "MSHQSEMLYYNEINVNMLANLQDICCTNTMTTLSVMSVHFTLRPKKKENRESTHHMCMILAPMDLVICKDKMWIRRRCRCNCVVDHFQFRYLFHHNNEFYGASGSAWGRCHDRCMAAERSLLMNCVFEMDDHRVFGGECNYSAFEPSGEWNNGMDMRMTEKPVVMHDMSLDANVRSGAPNMWFTMIHGKRPYLKGHVPMLVVNPRYCLDYVDPLLFYCQLAYAVGRATRPLIYHKGGSGGSGSHHHHHH*"
+  }
+}

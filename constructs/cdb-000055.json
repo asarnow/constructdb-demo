@@ -1,0 +1,20 @@
+{
+  "uid": "cdb-000055",
+  "schemaVersion": 4,
+  "id": "MT11",
+  "name": "Ferroxidin transporter — pcDNA3.1 GFP variant",
+  "colloquialName": "FRX-TR-pcDNA31",
+  "collection": "membrane-transporters",
+  "vector": "pcDNA3.1",
+  "resistance": "Kan",
+  "tags": "GFP",
+  "codonOpt": "Human",
+  "description": "Ferroxidin transporter subcloned into pcDNA3.1 with a C-terminal GGSGGSGGS-GFP tag.",
+  "geneFeatures": "Ferroxidin transporter, GFP tag, GGSGGSGGS linker.",
+  "snapgeneNotes": "SnapGene map regenerated for the demo (synthetic).",
+  "orderedBy": "Core Facility",
+  "orderNumber": "DEMO-000051-Z",
+  "sequences": {
+    "aaSequence": "MTRNMMANHWYLVQMMMCTFCHITLDPQVMRLTVETQRPCTIRGSNWHTSVVCELACYRGGPYLIHCRYGECKKATQIDSYLTYFREQIPVGKGMATFTEECVSHAYMGFYNNWVPRYIQTVQCEFTVIHTPVATKKYAWRDRCRDMYASRLMQQRWKLKMHSHCLYKKQAKKKLVMSHGGGSGGSGGSGSHHHHHH*"
+  }
+}

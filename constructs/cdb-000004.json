@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000004",
+  "schemaVersion": 4,
+  "id": "",
+  "name": "Umbraline channel subunit — pGEX-4T-1 FLAG variant",
+  "colloquialName": "UMB-1-pGEX4T1",
+  "collection": "membrane-transporters",
+  "vector": "pGEX-4T-1",
+  "resistance": "Spec",
+  "tags": "FLAG",
+  "codonOpt": "E. coli",
+  "description": "Umbraline channel subunit subcloned into pGEX-4T-1 with a C-terminal GGSGGS-FLAG tag.",
+  "geneFeatures": "Umbraline channel subunit, FLAG tag, GGSGGS linker.",
+  "orderedBy": "Lab Manager",
+  "orderNumber": "DEMO-000004-E",
+  "sequences": {
+    "aaSequence": "MKYRLPIDILTLGLQNIQDQQRATQHSWPENIRWHCHPYHQRCGSVVSIQGLNGSCTRFLILHWSFNFQGRYHMVAACSEHFGCNTLNLENRSALEEDLPKYAGIPALANSNPYANAHYWALKRECHLMLWEAYWAAQNSPLVDDWVWAELKQALVWSDMNQNHDEEIWQWIYFVSMVVIGHSLCCMSWNSKMWIAASGSHFFYFKWCGGSGGSGSHHHHHH*"
+  }
+}

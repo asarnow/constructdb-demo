@@ -1,0 +1,26 @@
+{
+  "title": "ConstructDB Demo Library",
+  "collections": [
+    {
+      "id": "membrane-transporters",
+      "label": "Membrane Transporters"
+    },
+    {
+      "id": "fluorescent-reporters",
+      "label": "Fluorescent Reporters"
+    },
+    {
+      "id": "enzyme-engineering",
+      "label": "Enzyme Engineering"
+    },
+    {
+      "id": "receptor-ectodomains",
+      "label": "Receptor Ectodomains"
+    },
+    {
+      "id": "antibody-scaffolds",
+      "label": "Antibody Scaffolds",
+      "parent": "receptor-ectodomains"
+    }
+  ]
+}

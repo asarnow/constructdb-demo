@@ -1,0 +1,22 @@
+{
+  "uid": "cdb-000042",
+  "schemaVersion": 4,
+  "id": "RE10",
+  "name": "Thallorin binding module — pMAL-c5X MBP variant",
+  "colloquialName": "THL-BM-pMALc5X",
+  "collection": "receptor-ectodomains",
+  "location": {
+    "position": "B12"
+  },
+  "vector": "pMAL-c5X",
+  "resistance": "Spec",
+  "tags": "MBP",
+  "codonOpt": "E. coli",
+  "description": "Thallorin binding module subcloned into pMAL-c5X with a C-terminal GGGGS-MBP tag.",
+  "geneFeatures": "Thallorin binding module, MBP tag, GGGGS linker.",
+  "orderedBy": "Grad Student A",
+  "orderNumber": "DEMO-000039-N",
+  "sequences": {
+    "aaSequence": "MSKMNRCDYTKRGTMMHENWVFVLFETIHKVWFHNTDHCVNGHGPWMHRRNFKCFAEWAYDIRSAEQITVYSWLDNMNDDSFVFIGRLCEANNSDLGPAYLFEFDCQTKYEYGGSGPSCWIDSCLWRLCAGTVSSGQCLTKWPQDIMATVLVNFPIPFRYCAYYWWHLYDYDLMTVLRCLWPNIHCPHRHCVNFETHVNPGFWVQEPYTDERGKGRFGQHKIFSPSEDMQPWIRGLDGGGGSGSENLYFQGHHHHHHHH*"
+  }
+}

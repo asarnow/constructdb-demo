@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000041",
+  "schemaVersion": 4,
+  "id": "EZ15",
+  "name": "Sarpin toxin-like domain — pFastBac1 HA variant",
+  "colloquialName": "SRP-TX-pFastBac1",
+  "collection": "enzyme-engineering",
+  "vector": "pFastBac1",
+  "resistance": "Amp",
+  "tags": "HA",
+  "codonOpt": "Insect",
+  "description": "Sarpin toxin-like domain subcloned into pFastBac1 with a C-terminal GGSGGSGGS-HA tag.",
+  "geneFeatures": "Sarpin toxin-like domain, HA tag, GGSGGSGGS linker.",
+  "orderedBy": "Core Facility",
+  "orderNumber": "DEMO-000038-M",
+  "sequences": {
+    "aaSequence": "MHMYYVSWCRMTGSKVTFNGKSHDIAVGPPNWNKHYWEMHRLATKEDNLPQYQMKVYFFFRHQEQSDQLHRLESAVEELWYTQPKCQSASPTLAVSKFWNPDFWSRMKPCGKPWTGTHCWFCLHCDKTTFWTIDMVTEGTERPLARLDYRCKERQPGTHGLRNVKTIRYYYNSHCHNHKGMHDSYIAQTLQTMSLITKCYESCYAYVLSWFVCRAKRSYYESDHGCNTTTIASSYPTQQWGSGIKDGGEQVRLPGQMFNGSCEVCQTWKANCIHFHEYGFFKHALYIEDWVYFSATLFKKGGSGGSGGSGSHHHHHH*"
+  }
+}

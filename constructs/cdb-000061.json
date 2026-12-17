@@ -1,0 +1,20 @@
+{
+  "uid": "cdb-000061",
+  "schemaVersion": 4,
+  "id": "FR04",
+  "name": "Corvexin fluorescent timer — pFastBac1 GST variant",
+  "colloquialName": "CVX-FT-pFastBac1",
+  "collection": "fluorescent-reporters",
+  "vector": "pFastBac1",
+  "resistance": "Kan",
+  "tags": "GST",
+  "codonOpt": "Insect",
+  "description": "Corvexin fluorescent timer subcloned into pFastBac1 with a C-terminal GS-GST tag.",
+  "geneFeatures": "Corvexin fluorescent timer, GST tag, GS linker.",
+  "snapgeneNotes": "SnapGene map regenerated for the demo (synthetic).",
+  "orderedBy": "Postdoc A",
+  "orderNumber": "DEMO-000057-F",
+  "sequences": {
+    "aaSequence": "MHLNMFNQCIIHREGMPGAHIDYYPFNQIVGPDMRHAFIYWMPSGMQQFKNNIPDFPKPPDKCNDNDHAKISVKCWCFMGLPQQAVKNHAFNTCINTGSSCTLHLCRDKPALEWWYTKNRCYAPRPRRYEMMIYNMNTVEKSECGQIVHDWCGTVCIPKDNRSPTFSHKINDEEEKLNNTYNDINKKCGWPHQIGMPVFGRMLPHKVESKTHVCHMREDFSPQERLRYVWSSKSNEYSRYKFDCKYVDTVTEEHRNHPNRKWYKIWRGSGSHHHHHH*"
+  }
+}

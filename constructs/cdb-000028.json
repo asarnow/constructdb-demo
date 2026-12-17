@@ -1,0 +1,22 @@
+{
+  "uid": "cdb-000028",
+  "schemaVersion": 4,
+  "id": "AS02",
+  "name": "Quorin scFv scaffold — pET21b FLAG variant",
+  "colloquialName": "QRN-scFv-pET21b",
+  "collection": "antibody-scaffolds",
+  "location": {
+    "position": "B12"
+  },
+  "vector": "pET21b",
+  "resistance": "Amp",
+  "tags": "FLAG",
+  "codonOpt": "E. coli",
+  "description": "Quorin scFv scaffold subcloned into pET21b with a C-terminal GGSGGSGGS-FLAG tag.",
+  "geneFeatures": "Quorin scFv scaffold, FLAG tag, GGSGGSGGS linker.",
+  "orderedBy": "Summer Intern",
+  "orderNumber": "DEMO-000026-A",
+  "sequences": {
+    "aaSequence": "MWQATHWKGENKNDVGAVGEGNFHNTANPHIWYFAPYKRSQSGEWINDHLFFRNQSHGAQYPCDKMISHYDTGHMMECEFACCKFIYSYDSFPHWCEYRRWIGCVDESQGSCLWTYLHWGAKVLMNCVVRHNIMYFQHQLTCKLNPFEVHIIMYPRMGGSGGSGGSGSHHHHHH*"
+  }
+}

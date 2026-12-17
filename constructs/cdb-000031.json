@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000031",
+  "schemaVersion": 4,
+  "id": "EZ10",
+  "name": "Talvexin protease domain — pFastBac1 Strep-II variant",
+  "colloquialName": "TLV-PRO-pFastBac1",
+  "collection": "enzyme-engineering",
+  "vector": "pFastBac1",
+  "resistance": "Amp",
+  "tags": "Strep-II",
+  "codonOpt": "Insect",
+  "description": "Talvexin protease domain subcloned into pFastBac1 with a C-terminal GS-Strep-II tag.",
+  "geneFeatures": "Talvexin protease domain, Strep-II tag, GS linker.",
+  "orderedBy": "Summer Intern",
+  "orderNumber": "DEMO-000029-D",
+  "sequences": {
+    "aaSequence": "MTKMHPTPRMRCMQHNDPERQETNFTARWLEKMFDWRWIMDTNYQHVTTTPDFCCPWFIFCFFKLTCWTMIVAFMTGIEQDLWAMVLNDPMYMFNIRIHRKINEYHQYGLSVFHTNPWCEDNYIQRRFQYNRYVLSELDTFFCKTTNCRPCFKVQWCDRVQSWDGSGSHHHHHH*"
+  }
+}

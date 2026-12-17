@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000007",
+  "schemaVersion": 4,
+  "id": "RE01",
+  "name": "Nectivin receptor ectodomain — pcDNA3.1 HA variant",
+  "colloquialName": "NCT-ECD-pcDNA31",
+  "collection": "receptor-ectodomains",
+  "vector": "pcDNA3.1",
+  "resistance": "Kan",
+  "tags": "HA",
+  "codonOpt": "Human",
+  "description": "Nectivin receptor ectodomain subcloned into pcDNA3.1 with a C-terminal GGGGS-HA tag.",
+  "geneFeatures": "Nectivin receptor ectodomain, HA tag, GGGGS linker.",
+  "orderedBy": "Postdoc A",
+  "orderNumber": "DEMO-000007-H",
+  "sequences": {
+    "aaSequence": "MINKIAEHDRIEVVFWKHFFTWWNTCVNRNWRIHPALNMMKDQPSHNSWHAIRGCWMKLHDDAVRDLFNCSHLYGMWIYDYCGDDNSWHYMMWVTFIMIQWCCGYMPCTYNKPGNHLDICPNSCGGGGSGSHHHHHH*"
+  }
+}

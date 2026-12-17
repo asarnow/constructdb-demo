@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000033",
+  "schemaVersion": 4,
+  "id": "MT07",
+  "name": "Drovexin channel subunit — pMAL-c5X His6 variant",
+  "colloquialName": "DRV-CH-pMALc5X",
+  "collection": "membrane-transporters",
+  "vector": "pMAL-c5X",
+  "resistance": "Amp",
+  "tags": "His6",
+  "codonOpt": "E. coli",
+  "description": "Drovexin channel subunit subcloned into pMAL-c5X with a C-terminal GGS-His6 tag.",
+  "geneFeatures": "Drovexin channel subunit, His6 tag, GGS linker.",
+  "orderedBy": "Summer Intern",
+  "orderNumber": "DEMO-000031-F",
+  "sequences": {
+    "aaSequence": "MESSYYFRRHDVWCRYWGGSIFADQQCWEYQCASPGDAWQDHFRQHKHDHGCMYHMMTVQWTFTPDCTTCHRQQGGSVGQAFVYGLRWPFFFVPNGKKSWHVWASYPRIVDMNRQTMERLAMRSVGKFYGCYTYWWNEVAQPQPPERLPCMKFPQSIWDPNLSWYYDQWLEWINIRCGFPTNGVKYLWHWGHDHLSDFFATQSSLDRYDEPYLYYWRTSQYEDSSTEHNPPHHPRMDYAAYTVIDWHDACTDKLSWRTKMLWTVKFEQFWWHYFMWSKRFVHVYWMNQQSDCWKRFRPHMFMIVLCKGGSGSHHHHHH*"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000019",
+  "schemaVersion": 4,
+  "id": "RE05",
+  "name": "Vestigo nanocage scaffold I3-09 — pFastBac1 MBP variant",
+  "colloquialName": "VST-I309-pFastBac1",
+  "collection": "receptor-ectodomains",
+  "vector": "pFastBac1",
+  "resistance": "Spec",
+  "tags": "MBP",
+  "codonOpt": "Insect",
+  "description": "Vestigo nanocage scaffold I3-09 subcloned into pFastBac1 with a C-terminal GGGGS-MBP tag.",
+  "geneFeatures": "Vestigo nanocage scaffold I3-09, MBP tag, GGGGS linker.",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000018-S",
+  "sequences": {
+    "aaSequence": "MEATAEPQWFICHPWPHSHLVCVECCYQKWHGCNHEISFGVLQNMMNVLRMDCVNHKVIVIQYDDMMIMAHLNVITGQKHGAINQDKCRYTTFDANPVAREPHRISYVGAVMRCDKQHYYIVNCCEPSIFDMINQARLRIHDWPMHWKERNKSNTQEGRDPDMEIKKCQLYIVGEFIPVREEGYTQVDYIKSCLPSNMTVLIRCEIPHWKAYAQVFCNGWICHHVDNYKYALGYILGFIKARKMCEKPIQGGSGSHHHHHHHH*"
+  }
+}

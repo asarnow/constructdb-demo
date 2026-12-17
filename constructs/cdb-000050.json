@@ -1,0 +1,16 @@
+{
+  "uid": "cdb-000050",
+  "schemaVersion": 4,
+  "id": "EZ18",
+  "name": "Kinemogen motor domain — pET21b GST variant",
+  "colloquialName": "KNG-MOT-pET21b",
+  "collection": "enzyme-engineering",
+  "vector": "pET21b",
+  "resistance": "Spec",
+  "tags": "GST",
+  "codonOpt": "E. coli",
+  "description": "Kinemogen motor domain subcloned into pET21b with a C-terminal GGSGGS-GST tag.",
+  "geneFeatures": "Kinemogen motor domain, GST tag, GGSGGS linker.",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000047-V"
+}

@@ -1,0 +1,20 @@
+{
+  "uid": "cdb-000025",
+  "schemaVersion": 4,
+  "id": "RE08",
+  "name": "Plexorin ectodomain-Fc fusion — pGEX-4T-1 mCherry variant",
+  "colloquialName": "PLX-Fc-pGEX4T1",
+  "collection": "receptor-ectodomains",
+  "vector": "pGEX-4T-1",
+  "resistance": "Kan",
+  "tags": "mCherry",
+  "codonOpt": "E. coli",
+  "description": "Plexorin ectodomain-Fc fusion subcloned into pGEX-4T-1 with a C-terminal GS-mCherry tag.",
+  "geneFeatures": "Plexorin ectodomain-Fc fusion, mCherry tag, GS linker.",
+  "snapgeneNotes": "SnapGene map regenerated for the demo (synthetic).",
+  "orderedBy": "Grad Student A",
+  "orderNumber": "DEMO-000023-X",
+  "sequences": {
+    "aaSequence": "MIWNCKSFLGINVNEKQGYATCPWTMDFKQSVDKIIEGDGVLCPWRSSFPTNYMYAIRVRILHYFACNYYFVDHDHDYLGMDQVRSIWTVTYWRVCRRNMLDLDDHFSCPKEMSTADWPNLAYCMNMDYYCRFPYRLAQSLNDQAPKWGPYFKYSAVCNCEIAGEMMEQSETEGGSGSHHHHHH*"
+  }
+}

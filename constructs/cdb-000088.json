@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000088",
+  "schemaVersion": 4,
+  "id": "MT15",
+  "name": "Fenwick transporter subunit — pMAL-c5X Strep-II variant",
+  "colloquialName": "FNW-TR-pMALc5X",
+  "collection": "membrane-transporters",
+  "vector": "pMAL-c5X",
+  "resistance": "Spec",
+  "tags": "Strep-II",
+  "codonOpt": "E. coli",
+  "description": "Fenwick transporter subunit subcloned into pMAL-c5X with a C-terminal GGGGS-Strep-II tag.",
+  "geneFeatures": "Fenwick transporter subunit, Strep-II tag, GGGGS linker.",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000081-D",
+  "sequences": {
+    "aaSequence": "MYCNFFLGSKIGANQADIQWWHDTKFPKMKFCHGEPRNSTPTGEVTRVHWFSCILQMMQQHQCRECQMCCFVDWYATSHIDKVITMTHGPPWNFQFIDERDKAAIRYPQGQTHCFCLFPFDDEPPFMKHQDMAAYHWESKREPWMKSKQDFHHYQIGHWFDYNQMNTMGYGFDSLQKPRMWWTSNGTIALFPFFPHLYHIKWDSIQEANSRSCGGGGSGSHHHHHH*"
+  }
+}

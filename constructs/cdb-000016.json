@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000016",
+  "schemaVersion": 4,
+  "id": "EZ07",
+  "name": "Solenon kinase domain — pcDNA3.1 MBP variant",
+  "colloquialName": "SLN-KIN-pcDNA31",
+  "collection": "enzyme-engineering",
+  "vector": "pcDNA3.1",
+  "resistance": "Spec",
+  "tags": "MBP",
+  "codonOpt": "Human",
+  "description": "Solenon kinase domain subcloned into pcDNA3.1 with a C-terminal GGSGGSGGS-MBP tag.",
+  "geneFeatures": "Solenon kinase domain, MBP tag, GGSGGSGGS linker.",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000015-P",
+  "sequences": {
+    "aaSequence": "MKEHVFWPENESCNPTIKSEHFSKQPYETWPWGGESDLNIEEHVYIHVRYKGGRGEHIYDKWMPYNHMCSADQSVTTWDGCHTWTNKTTMCCNKWKGLMSFCHTEDFVLRLNKKPMPIGSHQWATGAVALVIVISLHRLWIVMRTAWPAWMIAPVREEEIKQTKPPVNIPWSTNVYHIGYVPNHVDVLRGVNARALNMFFNCIWAYKWSGRIMRHLKHAPPGWCRRCDLSIEEGGSGSHHHHHHHH*"
+  }
+}

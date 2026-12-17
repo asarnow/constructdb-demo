@@ -1,0 +1,22 @@
+{
+  "uid": "cdb-000054",
+  "schemaVersion": 4,
+  "id": "MT10",
+  "name": "Ferroxidin transporter — pMAL-c5X GFP variant",
+  "colloquialName": "FRX-TR-pMALc5X",
+  "collection": "membrane-transporters",
+  "location": {
+    "position": "A9"
+  },
+  "vector": "pMAL-c5X",
+  "resistance": "Kan",
+  "tags": "GFP",
+  "codonOpt": "E. coli",
+  "description": "Ferroxidin transporter subcloned into pMAL-c5X with a C-terminal GGSGGS-GFP tag.",
+  "geneFeatures": "Ferroxidin transporter, GFP tag, GGSGGS linker.",
+  "orderedBy": "Summer Intern",
+  "orderNumber": "DEMO-000050-Y",
+  "sequences": {
+    "aaSequence": "MAFRQLGAERPTSTVACRNCSTAFQFCPNHPDGTLILTWCTPFYQVPIPQHTCFCQIVVQTQDVSQTVVNQIKSQTHWLRPKWTLMAQFAKIVWWVGEPGQQEDECTDCCQVVIIYTCCFCYKTYNPIWLCDLMQPSNIVNQSHLLWTAKFLEEHWTYRNDCCNGRWADPHYAFVPQTGSLWGFLIMFVLMHIGFVTLDHFRQTGDVNLQKRNGWHHNFRNFCKFHSRAHDGDQQITKGGSGGSGSHHHHHH*"
+  }
+}

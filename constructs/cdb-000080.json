@@ -1,0 +1,16 @@
+{
+  "uid": "cdb-000080",
+  "schemaVersion": 4,
+  "id": "RE23",
+  "name": "Milovex receptor decoy — pMAL-c5X mCherry variant",
+  "colloquialName": "MLV-DEC-pMALc5X",
+  "collection": "receptor-ectodomains",
+  "vector": "pMAL-c5X",
+  "resistance": "Kan",
+  "tags": "mCherry",
+  "codonOpt": "E. coli",
+  "description": "Milovex receptor decoy subcloned into pMAL-c5X with a C-terminal GGSGGSGGS-mCherry tag.",
+  "geneFeatures": "Milovex receptor decoy, mCherry tag, GGSGGSGGS linker.",
+  "orderedBy": "Core Facility",
+  "orderNumber": "DEMO-000075-X"
+}

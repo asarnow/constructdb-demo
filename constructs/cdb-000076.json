@@ -1,0 +1,17 @@
+{
+  "uid": "cdb-000076",
+  "schemaVersion": 4,
+  "id": "FR08",
+  "name": "Grendolin reporter fusion — pET28a GFP variant",
+  "colloquialName": "GRN-RF-pET28a",
+  "collection": "fluorescent-reporters",
+  "vector": "pET28a",
+  "resistance": "Spec",
+  "tags": "GFP",
+  "codonOpt": "E. coli",
+  "description": "Grendolin reporter fusion subcloned into pET28a with a C-terminal GS-GFP tag.",
+  "geneFeatures": "Grendolin reporter fusion, GFP tag, GS linker.",
+  "snapgeneNotes": "SnapGene map regenerated for the demo (synthetic).",
+  "orderedBy": "Summer Intern",
+  "orderNumber": "DEMO-000071-T"
+}

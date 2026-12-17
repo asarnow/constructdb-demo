@@ -1,0 +1,16 @@
+{
+  "uid": "cdb-000063",
+  "schemaVersion": 4,
+  "id": "FR06",
+  "name": "Corvexin fluorescent timer — pET21b His6 variant",
+  "colloquialName": "CVX-FT-pET21b",
+  "collection": "fluorescent-reporters",
+  "vector": "pET21b",
+  "resistance": "Kan",
+  "tags": "His6",
+  "codonOpt": "E. coli",
+  "description": "Corvexin fluorescent timer subcloned into pET21b with a C-terminal GGSGGS-His6 tag.",
+  "geneFeatures": "Corvexin fluorescent timer, His6 tag, GGSGGS linker.",
+  "orderedBy": "Grad Student A",
+  "orderNumber": "DEMO-000059-H"
+}

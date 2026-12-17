@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000091",
+  "schemaVersion": 4,
+  "id": "EZ24",
+  "name": "Larkspur enzyme variant — pET28a GFP variant",
+  "colloquialName": "LRK-VAR-pET28a",
+  "collection": "enzyme-engineering",
+  "vector": "pET28a",
+  "resistance": "Cm",
+  "tags": "GFP",
+  "codonOpt": "E. coli",
+  "description": "Larkspur enzyme variant subcloned into pET28a with a C-terminal GS-GFP tag.",
+  "geneFeatures": "Larkspur enzyme variant, GFP tag, GS linker.",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000084-G",
+  "sequences": {
+    "aaSequence": "MIWEHIWTDAPRFEHQKINRQDEEWCLRLPAYSKCEWYLQYTGWKPVIMECANIYRRWIGVWITFCHQSYDKTTVNSNRWAHWTKTNYTSMYTTDMVLCQAHGGWPMCEWDIRWLWSYHVANMWWPPPTVQWGGHMHYMGSGSHHHHHH*"
+  }
+}

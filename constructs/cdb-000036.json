@@ -1,0 +1,16 @@
+{
+  "uid": "cdb-000036",
+  "schemaVersion": 4,
+  "id": "EZ13",
+  "name": "Norvexin adaptor protein — pET21b FLAG variant",
+  "colloquialName": "NRV-AD-pET21b",
+  "collection": "enzyme-engineering",
+  "vector": "pET21b",
+  "resistance": "Kan",
+  "tags": "FLAG",
+  "codonOpt": "E. coli",
+  "description": "Norvexin adaptor protein subcloned into pET21b with a C-terminal GS-FLAG tag.",
+  "geneFeatures": "Norvexin adaptor protein, FLAG tag, GS linker.",
+  "orderedBy": "Core Facility",
+  "orderNumber": "DEMO-000034-I"
+}

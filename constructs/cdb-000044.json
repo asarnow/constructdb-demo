@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000044",
+  "schemaVersion": 4,
+  "id": "RE12",
+  "name": "Thallorin binding module — pFastBac1 mCherry variant",
+  "colloquialName": "THL-BM-pFastBac1",
+  "collection": "receptor-ectodomains",
+  "vector": "pFastBac1",
+  "resistance": "Amp",
+  "tags": "mCherry",
+  "codonOpt": "Insect",
+  "description": "Thallorin binding module subcloned into pFastBac1 with a C-terminal GGSGGSGGS-mCherry tag.",
+  "geneFeatures": "Thallorin binding module, mCherry tag, GGSGGSGGS linker.",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000041-P",
+  "sequences": {
+    "aaSequence": "MCEAPQELFYEKYWMREIMCNYDNWGHAFPKYNRWYLHVMRYGHEVRKYIWARQPISTHLSFGDGGMVGFEVGMHAGLVVFLNMIIIAARYTFNYGNRNCTKTHQWFWIPTDTRYVTKHPAWHTITEKILLDCIQYMMWQMTKTMGHHCKIDVLFVCQNYYDFSGFRHGGAGFTPWAAWLTGNDAYIENPSNCYKWPCGRSYYGKEKAFFRRGCIAYYSSGIRRFFLLRGHHLPCRYTSCCPEDMHLQPCKIIAIMWLIFGGSGGSGGSGSHHHHHH*"
+  }
+}

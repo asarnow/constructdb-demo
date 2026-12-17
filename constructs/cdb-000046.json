@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000046",
+  "schemaVersion": 4,
+  "id": "RE14",
+  "name": "Brivexin decoy receptor — pFastBac1 GST variant",
+  "colloquialName": "BRV-DEC-pFastBac1",
+  "collection": "receptor-ectodomains",
+  "vector": "pFastBac1",
+  "resistance": "Spec",
+  "tags": "GST",
+  "codonOpt": "Insect",
+  "description": "Brivexin decoy receptor subcloned into pFastBac1 with a C-terminal GS-GST tag.",
+  "geneFeatures": "Brivexin decoy receptor, GST tag, GS linker.",
+  "orderedBy": "Grad Student A",
+  "orderNumber": "DEMO-000043-R",
+  "sequences": {
+    "aaSequence": "MNYGVAAIPQMVFATPWWEPHCLSAHCNYDTNWEAEAGASFRPDYSPNCAPMMVTVWDCCYISCKVPCKDMFSCWLKGDEIWVTVLCRCYNTMKIPIFVEQHKEIKFWELDRGSGSHHHHHH*"
+  }
+}

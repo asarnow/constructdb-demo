@@ -1,0 +1,16 @@
+{
+  "uid": "cdb-000078",
+  "schemaVersion": 4,
+  "id": "EZ22",
+  "name": "Ashvara kinase-like domain — pET28a FLAG variant",
+  "colloquialName": "ASH-KIN-pET28a",
+  "collection": "enzyme-engineering",
+  "vector": "pET28a",
+  "resistance": "Kan",
+  "tags": "FLAG",
+  "codonOpt": "E. coli",
+  "description": "Ashvara kinase-like domain subcloned into pET28a with a C-terminal GGSGGSGGS-FLAG tag.",
+  "geneFeatures": "Ashvara kinase-like domain, FLAG tag, GGSGGSGGS linker.",
+  "orderedBy": "Summer Intern",
+  "orderNumber": "DEMO-000073-V"
+}

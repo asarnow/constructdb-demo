@@ -1,0 +1,22 @@
+{
+  "uid": "cdb-000073",
+  "schemaVersion": 4,
+  "id": "MT12",
+  "name": "Velantine transporter — pFastBac1 GST variant",
+  "colloquialName": "VLN-TR-pFastBac1",
+  "collection": "membrane-transporters",
+  "location": {
+    "position": "B12"
+  },
+  "vector": "pFastBac1",
+  "resistance": "Cm",
+  "tags": "GST",
+  "codonOpt": "Insect",
+  "description": "Velantine transporter subcloned into pFastBac1 with a C-terminal GGGGS-GST tag.",
+  "geneFeatures": "Velantine transporter, GST tag, GGGGS linker.",
+  "orderedBy": "Summer Intern",
+  "orderNumber": "DEMO-000068-Q",
+  "sequences": {
+    "aaSequence": "MFGFDFYCNGWFWVGARSDKPWQECGTNYTFQTMACKCMSNVFKGWYSQPEFHRYCDCRSQSWQDSTELANNRAIKQWQDTWNMCDANQQNKENGESMESRYGMIQGHLMERMKRKVAKMQDCNKNTRINCYENINRLKDTLQQIVVVSTDYYCLMGAIDWHIAQKLFLGLHFKFNEQGIMLQNCEIYRPVHLAIIMKSNCFWVDPIGTQVRYYCVQWYVPQCTRTKNICDYELYASEISYANRHDDQKIYLYQVHSLPLSIVDREHKKGGGGSGSHHHHHH*"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "uid": "cdb-000015",
+  "schemaVersion": 4,
+  "id": "EZ06",
+  "name": "Calyxol synthase — pGEX-4T-1 GFP variant",
+  "colloquialName": "CLX-SYN-pGEX4T1",
+  "collection": "enzyme-engineering",
+  "vector": "pGEX-4T-1",
+  "resistance": "Amp",
+  "tags": "GFP",
+  "codonOpt": "E. coli",
+  "description": "Calyxol synthase subcloned into pGEX-4T-1 with a C-terminal GGS-GFP tag.",
+  "geneFeatures": "Calyxol synthase, GFP tag, GGS linker.",
+  "orderedBy": "Postdoc B",
+  "orderNumber": "DEMO-000014-O"
+}

@@ -1,0 +1,20 @@
+{
+  "uid": "cdb-000087",
+  "schemaVersion": 4,
+  "id": "MT14",
+  "name": "Fenwick transporter subunit — pGEX-4T-1 MBP variant",
+  "colloquialName": "FNW-TR-pGEX4T1",
+  "collection": "membrane-transporters",
+  "vector": "pGEX-4T-1",
+  "resistance": "Spec",
+  "tags": "MBP",
+  "codonOpt": "E. coli",
+  "description": "Fenwick transporter subunit subcloned into pGEX-4T-1 with a C-terminal GGSGGSGGS-MBP tag. Chimeric fusion construct assembled for a surface-display screen.",
+  "geneFeatures": "Fenwick transporter subunit, MBP tag, GGSGGSGGS linker.",
+  "mutations": "Q45L substitution relative to the parent scaffold (synthetic demo variant).",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000080-C",
+  "sequences": {
+    "aaSequence": "MGTWPQNIKLDNRYCKSSEAMPVQWKEPGWMIPGFNMTWNYIQNPVKLVALTIKFCTRMWILSKMHWSGCNKIKLSHMYDFHQSNPQFMMKPVNLCDDHRHPEFMGFPHSPWCETVHDWNSPFVVTCAAMSGQQVKGWGYEGWRQMERMNQWPPAAGADFFSYCGFQFGGSGGSGGSGSHHHHHH*"
+  }
+}

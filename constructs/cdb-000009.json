@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000009",
+  "schemaVersion": 4,
+  "id": "RE03",
+  "name": "Nectivin receptor ectodomain — pET28a His6 variant",
+  "colloquialName": "NCT-ECD-pET28a",
+  "collection": "receptor-ectodomains",
+  "vector": "pET28a",
+  "resistance": "Kan",
+  "tags": "His6",
+  "codonOpt": "E. coli",
+  "description": "Nectivin receptor ectodomain subcloned into pET28a with a C-terminal GGSGGSGGS-His6 tag.",
+  "geneFeatures": "Nectivin receptor ectodomain, His6 tag, GGSGGSGGS linker.",
+  "orderedBy": "Lab Manager",
+  "orderNumber": "DEMO-000009-J",
+  "sequences": {
+    "aaSequence": "MLTVGQEFVKPLNITAAWSAQSDTPAPDKMIRNRPFTCETNRCIRTSWVFARVRVDEKGMLKVPQPIKNSRWMFPFGFWPNAPRKQPKRDNAEMHDITLYGRRRGRSAVLMKESREDHFVRWKMTWMRTEGGSGGSGGSGSHHHHHH*"
+  }
+}

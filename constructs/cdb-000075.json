@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000075",
+  "schemaVersion": 4,
+  "id": "FR07",
+  "name": "Grendolin reporter fusion — pFastBac1 GFP variant",
+  "colloquialName": "GRN-RF-pFastBac1",
+  "collection": "fluorescent-reporters",
+  "vector": "pFastBac1",
+  "resistance": "Spec",
+  "tags": "GFP",
+  "codonOpt": "Insect",
+  "description": "Grendolin reporter fusion subcloned into pFastBac1 with a C-terminal GGSGGS-GFP tag.",
+  "geneFeatures": "Grendolin reporter fusion, GFP tag, GGSGGS linker.",
+  "orderedBy": "Summer Intern",
+  "orderNumber": "DEMO-000070-S",
+  "sequences": {
+    "aaSequence": "MQCDDYQKLQEGLGMTRTKADNNAWFEGVKILYFTEIGVSCRTRILNNHMTIEEQFHERQIMQATFCDQPAVSKTCPNKVMTWWVVKGHCALPMRCIMVDMDFCVNASIYLHSIPHHGHYMNLSLQECQVPTCIGLDLPWYNCCMWNPDIRPLAQPSKFISPKQGINQSMYGQQVSAMHGFKGVFPGCWIWKLDKHKSLWMHGAGGSGGSGSHHHHHH*"
+  }
+}

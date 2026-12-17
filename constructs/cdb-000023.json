@@ -1,0 +1,22 @@
+{
+  "uid": "cdb-000023",
+  "schemaVersion": 4,
+  "id": "FR03",
+  "name": "Halcyra fluorescent reporter — pGEX-4T-1 Strep-II variant",
+  "colloquialName": "HLC-FR1-pGEX4T1",
+  "collection": "fluorescent-reporters",
+  "location": {
+    "position": "B12"
+  },
+  "vector": "pGEX-4T-1",
+  "resistance": "Spec",
+  "tags": "Strep-II",
+  "codonOpt": "E. coli",
+  "description": "Halcyra fluorescent reporter subcloned into pGEX-4T-1 with a C-terminal GGSGGSGGS-Strep-II tag.",
+  "geneFeatures": "Halcyra fluorescent reporter, Strep-II tag, GGSGGSGGS linker.",
+  "orderedBy": "Postdoc B",
+  "orderNumber": "DEMO-000022-W",
+  "sequences": {
+    "aaSequence": "MDCHSVMEAHSSMKEMTLASCHDNDDYNNRLCSSLYLELIFFWSTHCGTGWTFKPHYMSNTDIDYVPELTFSNQFEFDQWQMCHWRDMQDFKIMDTNKNHLQTFCVQTWTMAMFCSCLQGGQKFNNHEDSLRHRCKSDHCTDYVMHEAMCCMMRPQQFYCLQLCNSVMDNCPEVFRLNIAKLTHRSFTGGVHKCQAFDYCGLPVSRMNHKRCIDQANACEDQTIQQTGEPEMSCIQHCECTHVQHDFKNEHQTQGADINNHTEKNWPKGSYTSHCMTLNRTKSDNPCHFRDFCYDYHRSAANWHWTDVQVCPSKGGSGGSGGSGSHHHHHH*"
+  }
+}

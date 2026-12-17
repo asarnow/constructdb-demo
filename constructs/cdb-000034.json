@@ -1,0 +1,22 @@
+{
+  "uid": "cdb-000034",
+  "schemaVersion": 4,
+  "id": "EZ11",
+  "name": "Norvexin adaptor protein — pFastBac1 FLAG variant",
+  "colloquialName": "NRV-AD-pFastBac1",
+  "collection": "enzyme-engineering",
+  "location": {
+    "position": "A9"
+  },
+  "vector": "pFastBac1",
+  "resistance": "Spec",
+  "tags": "FLAG",
+  "codonOpt": "Insect",
+  "description": "Norvexin adaptor protein subcloned into pFastBac1 with a C-terminal GGSGGSGGS-FLAG tag.",
+  "geneFeatures": "Norvexin adaptor protein, FLAG tag, GGSGGSGGS linker.",
+  "orderedBy": "Grad Student A",
+  "orderNumber": "DEMO-000032-G",
+  "sequences": {
+    "aaSequence": "MGIINKYRRLGQEFRDYLIEHVPSMDKRPSHSVTGTRAVEAHRMLMPSRSWTHTFIWMVWSGQDWDLQEFDVDGKPTQWCADQWMAYIMLMCFDNDGTCMRDYIQDSRKDFIEESSGEIVTMNRGKDHVDMCRHQYAHIGWRGMADDGCKVEHQGGSGGSGGSGSHHHHHH*"
+  }
+}

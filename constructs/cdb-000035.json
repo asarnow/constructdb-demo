@@ -1,0 +1,20 @@
+{
+  "uid": "cdb-000035",
+  "schemaVersion": 4,
+  "id": "EZ12",
+  "name": "Norvexin adaptor protein — pET28a HA variant",
+  "colloquialName": "NRV-AD-pET28a",
+  "collection": "enzyme-engineering",
+  "vector": "pET28a",
+  "resistance": "Amp",
+  "tags": "HA",
+  "codonOpt": "E. coli",
+  "description": "Norvexin adaptor protein subcloned into pET28a with a C-terminal GGSGGSGGS-HA tag.",
+  "geneFeatures": "Norvexin adaptor protein, HA tag, GGSGGSGGS linker.",
+  "snapgeneNotes": "SnapGene map regenerated for the demo (synthetic).",
+  "orderedBy": "Lab Manager",
+  "orderNumber": "DEMO-000033-H",
+  "sequences": {
+    "aaSequence": "MYTFYYDKHEAHSINFWFQTWGHKEYDSFPHVAIMGVIGHVDKYAYGNKCNCVFDYIYCKNQRSWIGARMCTHREAYQPPCPYAWQAQTWVMERYQTASWFQHQDYHNGVIRKFNCSMTMCLEYRTFEARKIQNFIPWWGKARMMTDPWRLFPPVPKCYQTSFMWHHMMPFLKKRQWVFPDSSYHKSRHNLLFSHDWSCDAWCWCPVVHVKSCCHIRWLCYCQEFQTYQIGWLAEHWDVSQTANSHFNAPRFKEYGGSGGSGGSGSHHHHHH*"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000014",
+  "schemaVersion": 4,
+  "id": "EZ05",
+  "name": "Calyxol synthase — pET21b HA variant",
+  "colloquialName": "CLX-SYN-pET21b",
+  "collection": "enzyme-engineering",
+  "vector": "pET21b",
+  "resistance": "Amp",
+  "tags": "HA",
+  "codonOpt": "E. coli",
+  "description": "Calyxol synthase subcloned into pET21b with a C-terminal GGSGGSGGS-HA tag.",
+  "geneFeatures": "Calyxol synthase, HA tag, GGSGGSGGS linker.",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000013-N",
+  "sequences": {
+    "aaSequence": "MGPGDFVLIKSQHGPNDMGEWSRIRYMSGGVSDYHLHPCALKSNVMMFRNIEDIKYDFAQIYCRKWNAPHRHVRFMNAACPNNWVITPTNLHWECPRSFPQMFDIDMAIVAMERSDTEKDLFIHGPCKSLNMFSHYLWQVCFTVAITGGSGGSGGSGSHHHHHH*"
+  }
+}

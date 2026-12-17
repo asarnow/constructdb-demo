@@ -1,0 +1,17 @@
+{
+  "uid": "cdb-000084",
+  "schemaVersion": 4,
+  "id": "FR11",
+  "name": "Petrichor fluorescent sensor — pET28a Strep-II variant",
+  "colloquialName": "PTC-FS-pET28a",
+  "collection": "fluorescent-reporters",
+  "location": {
+    "position": "C11"
+  },
+  "vector": "pET28a",
+  "resistance": "Amp",
+  "tags": "Strep-II",
+  "codonOpt": "E. coli",
+  "description": "Petrichor fluorescent sensor subcloned into pET28a with a C-terminal GGGGS-Strep-II tag.",
+  "geneFeatures": "Petrichor fluorescent sensor, Strep-II tag, GGGGS linker."
+}

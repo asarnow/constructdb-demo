@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000027",
+  "schemaVersion": 4,
+  "id": "AS01",
+  "name": "Quorin scFv scaffold — pET28a GST variant",
+  "colloquialName": "QRN-scFv-pET28a",
+  "collection": "antibody-scaffolds",
+  "vector": "pET28a",
+  "resistance": "Amp",
+  "tags": "GST",
+  "codonOpt": "E. coli",
+  "description": "Quorin scFv scaffold subcloned into pET28a with a C-terminal GGSGGSGGS-GST tag. Chimeric fusion construct assembled for a surface-display screen.",
+  "geneFeatures": "Quorin scFv scaffold, GST tag, GGSGGSGGS linker.",
+  "orderedBy": "Postdoc B",
+  "orderNumber": "DEMO-000025-Z",
+  "sequences": {
+    "aaSequence": "MDNQDDFSVLRKEYAVDTHYWMCDCKKNTWIHFNTYWFQSPDRFQYLCERWCRMLTTCWHNVWGICRTYPIMMRPHCYVGGVNLQNPRMGRDYNPKIGCVATWDQANVLRGCNAQCKNVPEYNQMKCATTTEWDFWFYLALLHACVKWRWNCPHEFPQHEFCIKMHETYYTMMMELSKKKFMFQMGMCEPNLKSTKRGHGWKNEYLYVGYVDGWYLKGQEDSIICDGWEGTPTWGLVGSNCGEVVSRWFMVVEHVCVHAPVHHVYMSLGDGRGDDMHNTTDPGGSGGSGGSGSHHHHHH*"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000079",
+  "schemaVersion": 4,
+  "id": "RE22",
+  "name": "Milovex receptor decoy — pGEX-4T-1 Myc variant",
+  "colloquialName": "MLV-DEC-pGEX4T1",
+  "collection": "receptor-ectodomains",
+  "vector": "pGEX-4T-1",
+  "resistance": "Kan",
+  "tags": "Myc",
+  "codonOpt": "E. coli",
+  "description": "Milovex receptor decoy subcloned into pGEX-4T-1 with a C-terminal GS-Myc tag. Chimeric fusion construct assembled for a surface-display screen.",
+  "geneFeatures": "Milovex receptor decoy, Myc tag, GS linker.",
+  "orderedBy": "Postdoc B",
+  "orderNumber": "DEMO-000074-W",
+  "sequences": {
+    "aaSequence": "MYAKSHKSSEMYRRADQMFQQHCPNYCFDWNNWKKCFQGIETVQYNPYDFIKGTAGFCIKHHQSTNLFQFQAWQNQWYCMEMDGHIDVLQKEAYYMTAMEPSESYPLAYKCTSQRFVWAEMNPDTMPKFDMLNAEPCICSNGKNDDIEFGFSYTGLVCNKQWHENVADYEPRWSWVDQWTEPQMSHRFDSDWIAAYGPMFPQMCCQDTFYMPTKQLSLTENMHGSGSHHHHHH*"
+  }
+}

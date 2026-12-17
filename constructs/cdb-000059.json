@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000059",
+  "schemaVersion": 4,
+  "id": "EZ19",
+  "name": "Rendrolin structural loop domain — pFastBac1 FLAG variant",
+  "colloquialName": "RND-LOOP-pFastBac1",
+  "collection": "enzyme-engineering",
+  "vector": "pFastBac1",
+  "resistance": "Cm",
+  "tags": "FLAG",
+  "codonOpt": "Insect",
+  "description": "Rendrolin structural loop domain subcloned into pFastBac1 with a C-terminal GGSGGSGGS-FLAG tag.",
+  "geneFeatures": "Rendrolin structural loop domain, FLAG tag, GGSGGSGGS linker.",
+  "orderedBy": "Core Facility",
+  "orderNumber": "DEMO-000055-D",
+  "sequences": {
+    "aaSequence": "MNVHAALRNPFMQAQTKCKTHFCPIMQAIVQSDFNEKEQQPPNKQANMAARGHNDKKTKSFDQHFQFVCIPGIETMCQSQDDLSGQFAKHVDQPMRDEVRMIMPQCMIESRIRFDRDKFHGVTKRPNTINKEEINSPEGHGFMGKFQSCDLIMMIDMNPRMAGIEGGSGGSGGSGSHHHHHH*"
+  }
+}

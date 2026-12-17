@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000060",
+  "schemaVersion": 4,
+  "id": "EZ20",
+  "name": "Rendrolin structural loop domain — pET28a His6 variant",
+  "colloquialName": "RND-LOOP-pET28a",
+  "collection": "enzyme-engineering",
+  "vector": "pET28a",
+  "resistance": "Amp",
+  "tags": "His6",
+  "codonOpt": "E. coli",
+  "description": "Rendrolin structural loop domain subcloned into pET28a with a C-terminal GGS-His6 tag.",
+  "geneFeatures": "Rendrolin structural loop domain, His6 tag, GGS linker.",
+  "orderedBy": "Core Facility",
+  "orderNumber": "DEMO-000056-E",
+  "sequences": {
+    "aaSequence": "MCEEDDRGCKQHQSQEVDCALLDPCGGLAFVGMCKMIACDQTFRSVKNTMLFMECETRVTLTDVFSHQMQITELPMNQNCDCDVSQISKTEAKAMFGCAEKCQKVSVTMAMESPEVKHIKKFKIDQHIMATSFLVGDPCTKVQNMSCGHLFCEVMHRRVAQFENTHACKCGRVRRSECHSFGGHMSCEIVEMAGQIHGLKFGDLPDFVTPSRSDECSPDKTGVGVPEATEMCMAAIRDQCREICNTRDHRIPRFGSFAARFFDFVLHVPLASPGGSGSHHHHHH*"
+  }
+}

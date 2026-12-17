@@ -1,0 +1,17 @@
+{
+  "uid": "cdb-000086",
+  "schemaVersion": 4,
+  "id": "AS14",
+  "name": "Ondrelin scaffold nanobody — pET21b FLAG variant",
+  "colloquialName": "ONR-NB-pET21b",
+  "collection": "antibody-scaffolds",
+  "vector": "pET21b",
+  "resistance": "Spec",
+  "tags": "FLAG",
+  "codonOpt": "E. coli",
+  "description": "Ondrelin scaffold nanobody subcloned into pET21b with a C-terminal GGS-FLAG tag.",
+  "geneFeatures": "Ondrelin scaffold nanobody, FLAG tag, GGS linker.",
+  "sequences": {
+    "aaSequence": "MANERMFLYSWPRPPDMCSWMPVEQDHLALPPFNGDWEETMLGTNQSYTGFYCYMICGWYRDKMVRVRMPMAGRLRLYMHQYIWREQSDIEFYDRTQVLNQLKYDISATNIHGESISKWWYTPRNFQKRKAQFKTWSYYEITQFPANEAWCLGEGCPRNRRPATDRDKKQNHMYSGIDKFEAKMMEETSDITQGANNAQQYGNSQVRFKTKWRLQAFHPKCCNTDEWPVGIDTTKGGGEFPDWCVPYYWKLKEPAQVEEGTHWAPIYGYVNGVRSRDDLISDSNVTATPQMVRFWSCIEDGGGSGSHHHHHH*"
+  }
+}

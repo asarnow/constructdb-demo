@@ -1,0 +1,16 @@
+{
+  "uid": "cdb-000068",
+  "schemaVersion": 4,
+  "id": "RE20",
+  "name": "Ophrys receptor fragment — pcDNA3.1 Myc variant",
+  "colloquialName": "OPH-RF-pcDNA31",
+  "collection": "receptor-ectodomains",
+  "vector": "pcDNA3.1",
+  "resistance": "Spec",
+  "tags": "Myc",
+  "codonOpt": "Human",
+  "description": "Ophrys receptor fragment subcloned into pcDNA3.1 with a C-terminal GGSGGSGGS-Myc tag.",
+  "geneFeatures": "Ophrys receptor fragment, Myc tag, GGSGGSGGS linker.",
+  "orderedBy": "Summer Intern",
+  "orderNumber": "DEMO-000063-L"
+}

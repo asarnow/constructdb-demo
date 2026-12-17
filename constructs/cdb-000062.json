@@ -1,0 +1,22 @@
+{
+  "uid": "cdb-000062",
+  "schemaVersion": 4,
+  "id": "FR05",
+  "name": "Corvexin fluorescent timer — pET28a MBP variant",
+  "colloquialName": "CVX-FT-pET28a",
+  "collection": "fluorescent-reporters",
+  "location": {
+    "position": "A3"
+  },
+  "vector": "pET28a",
+  "resistance": "Spec",
+  "tags": "MBP",
+  "codonOpt": "E. coli",
+  "description": "Corvexin fluorescent timer subcloned into pET28a with a C-terminal GS-MBP tag.",
+  "geneFeatures": "Corvexin fluorescent timer, MBP tag, GS linker.",
+  "orderedBy": "Postdoc B",
+  "orderNumber": "DEMO-000058-G",
+  "sequences": {
+    "aaSequence": "MMMVQHEFKLCKYRFFWPSAARDMEYHTYPPLAKQFAGEACRNKYAVRCPQYVRDVFPRPGDIGEITQSKWQPETNMMHWVHCLVKPNSLLAVWNCMYAWIMIMEFIERDMDQDENPVSFDPEMVDRVFMLFENWHCLVVAYRFWAYVSIQIDWLYAKEPNKWERCFESGSGSHHHHHH*"
+  }
+}

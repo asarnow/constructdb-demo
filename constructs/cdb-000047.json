@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000047",
+  "schemaVersion": 4,
+  "id": "RE15",
+  "name": "Brivexin decoy receptor — pET28a GFP variant",
+  "colloquialName": "BRV-DEC-pET28a",
+  "collection": "receptor-ectodomains",
+  "vector": "pET28a",
+  "resistance": "Cm",
+  "tags": "GFP",
+  "codonOpt": "E. coli",
+  "description": "Brivexin decoy receptor subcloned into pET28a with a C-terminal GGSGGS-GFP tag.",
+  "geneFeatures": "Brivexin decoy receptor, GFP tag, GGSGGS linker.",
+  "orderedBy": "Grad Student A",
+  "orderNumber": "DEMO-000044-S",
+  "sequences": {
+    "aaSequence": "MTVHCPINYGYMMFNLSNVIEHQDFQMYSGMGNPEQRQHFRRHHHFTRYYEGTCACFSEAFIKQHMQEMVIDICHWMQYMWCRAKHCKQCYMNKRSWTDNEPAHTSWAKYQSDVDIFEMQCGFTFEPGQFEKDCQIHVEWMKVHWLTQKHGGSGGSGSHHHHHH*"
+  }
+}

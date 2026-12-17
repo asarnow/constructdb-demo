@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000012",
+  "schemaVersion": 4,
+  "id": "EZ03",
+  "name": "Bregmase reductase variant 7 — pET28a GST variant",
+  "colloquialName": "BRG-RDX7-pET28a",
+  "collection": "enzyme-engineering",
+  "vector": "pET28a",
+  "resistance": "Amp",
+  "tags": "GST",
+  "codonOpt": "E. coli",
+  "description": "Bregmase reductase variant 7 subcloned into pET28a with a C-terminal GGSGGSGGS-GST tag.",
+  "geneFeatures": "Bregmase reductase variant 7, GST tag, GGSGGSGGS linker.",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000012-M",
+  "sequences": {
+    "aaSequence": "MKLDLMNLNWSAWEMVNCPYNTDPVVKIPMYGIENCWATNVKVCHVRDQSVHIAVGKTHIGKTSDEWSNGHYRAFRHLPTDCRSNRPIGRVVKCTMSQEMERSQNYSIAINSSDEWKLDDFSGVQCNVQKAIQNALQGYTAPMPRDVMQNDFHSKSVSYKVFCKFFISDPSKGPFKGWLSAGCQRRAFIANSARNIMCALGVHPTIRVSDKCPNDPLDEVQIEATRMIEVLHAGEMTPACNWMCETFWGHYENICNILEAIHWIYKWQEMKSLVPPDGVTKYSQTHFNAHFIHNRSCSMICGGSGGSGGSGSHHHHHH*"
+  }
+}

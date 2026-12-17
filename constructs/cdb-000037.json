@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000037",
+  "schemaVersion": 4,
+  "id": "",
+  "name": "Chalgosome membrane anchor — pMAL-c5X MBP variant",
+  "colloquialName": "CHG-ANC-pMALc5X",
+  "collection": "membrane-transporters",
+  "vector": "pMAL-c5X",
+  "resistance": "Spec",
+  "tags": "MBP",
+  "codonOpt": "E. coli",
+  "description": "Chalgosome membrane anchor subcloned into pMAL-c5X with a C-terminal GGSGGS-MBP tag.",
+  "geneFeatures": "Chalgosome membrane anchor, MBP tag, GGSGGS linker.",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000035-J",
+  "sequences": {
+    "aaSequence": "MDKMFRQWTMLRMSHKYFYHGKEDAKRQFYYCYVEPRVDEIIWIRWCSGDWRVYHYDFFKWLHCRHNSYISGAHSKCIESWKIHVEPEHCMTDTNCCECLCGTCPMLHIMVGTQMEESRHGCNRCHNQLQDWNRLMTHYGDEYQWNMQTCKCPPLPDKRYTQTKKHTVVWDVQDPIDGGSGGSGSHHHHHH*"
+  }
+}

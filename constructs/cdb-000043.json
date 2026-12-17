@@ -1,0 +1,20 @@
+{
+  "uid": "cdb-000043",
+  "schemaVersion": 4,
+  "id": "RE11",
+  "name": "Thallorin binding module — pcDNA3.1 His6 variant",
+  "colloquialName": "THL-BM-pcDNA31",
+  "collection": "receptor-ectodomains",
+  "vector": "pcDNA3.1",
+  "resistance": "Cm",
+  "tags": "His6",
+  "codonOpt": "Human",
+  "description": "Thallorin binding module subcloned into pcDNA3.1 with a C-terminal GGS-His6 tag.",
+  "geneFeatures": "Thallorin binding module, His6 tag, GGS linker.",
+  "snapgeneNotes": "SnapGene map regenerated for the demo (synthetic).",
+  "orderedBy": "Rotation Student",
+  "orderNumber": "DEMO-000040-O",
+  "sequences": {
+    "aaSequence": "MPHYIFWTCQYFLDNGACMMGAMCPVSKIEHMANQSWKFYIPNYPFVGNPEASNWANHHGPSYWEAPDRVGACDSLCYPGCQHHIFCPRPRYFRNIQCADDHPLHWAQVSWGAAPPSTVSKAQWNEHHAQPGEACVCGDKLEHFYCGKYRWIWLVEAQRAWCLPHYHCLICDFQCLHMEGHALGKYCFDWMRQLMRWRWPAPRKFQALGNKYEIGPCGCSDEDLSYHDYGGSGSHHHHHH*"
+  }
+}

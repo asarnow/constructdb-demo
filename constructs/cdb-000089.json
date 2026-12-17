@@ -1,0 +1,20 @@
+{
+  "uid": "cdb-000089",
+  "schemaVersion": 4,
+  "id": "MT16",
+  "name": "Fenwick transporter subunit — pcDNA3.1 GST variant",
+  "colloquialName": "FNW-TR-pcDNA31",
+  "collection": "membrane-transporters",
+  "vector": "pcDNA3.1",
+  "resistance": "Amp",
+  "tags": "GST",
+  "codonOpt": "Human",
+  "description": "Fenwick transporter subunit subcloned into pcDNA3.1 with a C-terminal GS-GST tag.",
+  "geneFeatures": "Fenwick transporter subunit, GST tag, GS linker.",
+  "snapgeneNotes": "SnapGene map regenerated for the demo (synthetic).",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000082-E",
+  "sequences": {
+    "aaSequence": "MQNEYDPMCNQHIDAIFFANRWRFQYCLQEETMDDNKDIMDVMRVEMQEMWKRHDWDDYNFGTEFCREGVFSTYPSRQEPIHMRDLCYEDCTESCWTTTWEQPMFWDRNCPDNTIIQSAYPPNFCFSILKPRKINDSSHVAESTQGSTPKDYEIFMDMVYTYMLLFCSWVTKWPNDAKPFCGMFWPCMVCLNHPAYDKTFCNEDFDAFMSFRSRKEDWIRSSGFDTMMKCCLHWFARPGSGSHHHHHH*"
+  }
+}

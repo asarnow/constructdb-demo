@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000002",
+  "schemaVersion": 4,
+  "id": "MT02",
+  "name": "Zephyrin transporter ZT-3 — pET21b MBP variant",
+  "colloquialName": "ZT-3-pET21b",
+  "collection": "membrane-transporters",
+  "vector": "pET21b",
+  "resistance": "Kan",
+  "tags": "MBP",
+  "codonOpt": "E. coli",
+  "description": "Zephyrin transporter ZT-3 subcloned into pET21b with a C-terminal GGSGGS-MBP tag.",
+  "geneFeatures": "Zephyrin transporter ZT-3, MBP tag, GGSGGS linker.",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000002-C",
+  "sequences": {
+    "aaSequence": "MNCNALGLGWSTEKWFRWVYWQKAPAYGPTGGGKAYWWIWDGYGWVPIVHASGSFIPAHMCTTSFICRHHGHSESNYYWAENYSGQGMRSNYPAQICGCGNKIIVCIGWTDEVWWMTHRRRSGHGREKGTCCDSVPCEDIVMNMNQSDQIFSRMESPRMTVRVHGSMRQFTGVTVELSVEEYLAYHNLAHTEAVWRVRFGVEAMWLTPEDFMGTPRRCWMMADMLECHFVYKYGDTGNWWICFVHTDHTVWNKYCTYQLTTNNLGNYDKMMWDGAGGSGGSGSHHHHHH*"
+  }
+}

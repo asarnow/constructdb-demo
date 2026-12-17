@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000022",
+  "schemaVersion": 4,
+  "id": "FR02",
+  "name": "Halcyra fluorescent reporter — pET21b GST variant",
+  "colloquialName": "HLC-FR1-pET21b",
+  "collection": "fluorescent-reporters",
+  "vector": "pET21b",
+  "resistance": "Spec",
+  "tags": "GST",
+  "codonOpt": "E. coli",
+  "description": "Halcyra fluorescent reporter subcloned into pET21b with a C-terminal GGSGGSGGS-GST tag.",
+  "geneFeatures": "Halcyra fluorescent reporter, GST tag, GGSGGSGGS linker.",
+  "orderedBy": "Lab Manager",
+  "orderNumber": "DEMO-000021-V",
+  "sequences": {
+    "aaSequence": "MDSWSLGVLIGDIKVEYWCMGNQNMNDEDPSSKHAPIINCGPEFKCCVRRPEGIIGRGQIMIGAQWEAMPAFCEWVNGGLRGATWEYHRYMNCFCHEVYCSRMTDMKRCNFAWVKYWGLGGIAYEDQSIILDMGDCTKCLAQHAYEMNFHHIFSEHRQQKHKYWEQLNLEFTDIAAQWYKWQYFRFYMLAQHIMKNCHHTVPTVHEFVLDTSQIEKSWPPNRVNHMWAWNAWDNIYAFFQSWVHQTHDQCTWGCNNGFMGDKSILGWEQLMKLDDEYMVNPPDHRAVMDDCPNESHMHMVDIEKCRWKLAKWSKTSRIGMSRHDDHKRQPADRFAQCFGGSGGSGGSGSHHHHHH*"
+  }
+}

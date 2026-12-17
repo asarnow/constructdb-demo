@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000048",
+  "schemaVersion": 4,
+  "id": "EZ16",
+  "name": "Kinemogen motor domain — pFastBac1 His6 variant",
+  "colloquialName": "KNG-MOT-pFastBac1",
+  "collection": "enzyme-engineering",
+  "vector": "pFastBac1",
+  "resistance": "Spec",
+  "tags": "His6",
+  "codonOpt": "Insect",
+  "description": "Kinemogen motor domain subcloned into pFastBac1 with a C-terminal GGSGGS-His6 tag.",
+  "geneFeatures": "Kinemogen motor domain, His6 tag, GGSGGS linker.",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000045-T",
+  "sequences": {
+    "aaSequence": "MDAYKFVFRFWHRACYHTHKLYTIPLHIMWQAFLPISAPPYDWQYTMMRQCFVMDKNYWTMPCRMPTWMNSQRMSNYHRPVYCLIYMQMNWWESFAFQMWWFMRYQLPIPCCGQFYIVPQQMRHVRLFSMKQSQQKTCPLIPSIENLTDGQLKPSSDDVQMSLQHQIYEQWGIACAAYVNCTNRPIGDCSPCPMPNNKSPAINPDVRPADHTSDMDLTAQEIQDARTETEYYIPQPPQHKNTGQLLFNFPHWTALPNDAFVLEHLAANCSGGSGGSGSHHHHHH*"
+  }
+}

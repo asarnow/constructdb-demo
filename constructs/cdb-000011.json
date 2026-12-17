@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000011",
+  "schemaVersion": 4,
+  "id": "EZ02",
+  "name": "Bregmase reductase variant 7 — pFastBac1 Myc variant",
+  "colloquialName": "BRG-RDX7-pFastBac1",
+  "collection": "enzyme-engineering",
+  "vector": "pFastBac1",
+  "resistance": "Amp",
+  "tags": "Myc",
+  "codonOpt": "Insect",
+  "description": "Bregmase reductase variant 7 subcloned into pFastBac1 with a C-terminal GGGGS-Myc tag.",
+  "geneFeatures": "Bregmase reductase variant 7, Myc tag, GGGGS linker.",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000011-L",
+  "sequences": {
+    "aaSequence": "MVCVLVCLNEMFLMCFHQFFNTYRAMDTTAIGKHIQYFTHPTEVYLHCRGPIAHMNDNKNTRTKTRDLEKSEMNLLFEEKTWRYDMWWFPKVHGSQELKAILYACWFFQTWNYWGTPFAILRCSWRTNLLQCNDATQEASWSASSLLEEMHDYRPDDDYHTQREISLGTCYRLLVERVVDGSNFNDDYIEQGTREASDSHQKPTWPPQYDVGLYPCFEAMGIDPMMDVFLFDNMDPEIKMMPMMLRICELQAVWAKDDRRMRRYYGGGGSGSHHHHHH*"
+  }
+}

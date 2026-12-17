@@ -1,0 +1,20 @@
+{
+  "uid": "cdb-000064",
+  "schemaVersion": 4,
+  "id": "AS07",
+  "name": "Marsalin nanobody scaffold — pET21b FLAG variant",
+  "colloquialName": "MRS-NB-pET21b",
+  "collection": "antibody-scaffolds",
+  "vector": "pET21b",
+  "resistance": "Amp",
+  "tags": "FLAG",
+  "codonOpt": "E. coli",
+  "description": "Marsalin nanobody scaffold subcloned into pET21b with a C-terminal GGGGS-FLAG tag.",
+  "geneFeatures": "Marsalin nanobody scaffold, FLAG tag, GGGGS linker.",
+  "notes": "",
+  "orderedBy": "Postdoc A",
+  "orderNumber": "DEMO-000060-I",
+  "sequences": {
+    "aaSequence": "MPEDLKNDMKMSGYDNYAETFQWRTKQNNCNDMQRHWSNPILIDEVHSWGGSRMFPLSWGHGEEHNSYPLLCYQDFCLKKFVCEVLSFCGIVWSLVCYHALETEIHQCERCHICWENTCALCAPDFATMRASACYQEKVNFEETVHGGGGSGSHHHHHH*"
+  }
+}

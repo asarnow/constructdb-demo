@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000026",
+  "schemaVersion": 4,
+  "id": "RE09",
+  "name": "Plexorin ectodomain-Fc fusion — pMAL-c5X GFP variant",
+  "colloquialName": "PLX-Fc-pMALc5X",
+  "collection": "receptor-ectodomains",
+  "vector": "pMAL-c5X",
+  "resistance": "Cm",
+  "tags": "GFP",
+  "codonOpt": "E. coli",
+  "description": "Plexorin ectodomain-Fc fusion subcloned into pMAL-c5X with a C-terminal GGGGS-GFP tag.",
+  "geneFeatures": "Plexorin ectodomain-Fc fusion, GFP tag, GGGGS linker.",
+  "orderedBy": "Postdoc B",
+  "orderNumber": "DEMO-000024-Y",
+  "sequences": {
+    "aaSequence": "MIGHLSRHGDWRIPMDCHKEMSPEKGNYMATLYDWIEFTDQGASGCDVCVHYLDTLYHTTKFPCMSQLRRKSDLRAAFMADESLYCYRMPFRHIACDICFYDQRPFHCKGQAGCIMIASVAYVSPGLCIFYVWKSFFEHEICLAQAESELMNGIFVRPEGGGGSGSHHHHHH*"
+  }
+}

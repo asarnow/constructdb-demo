@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000071",
+  "schemaVersion": 4,
+  "id": "AS11",
+  "name": "Sculpin binding domain — pFastBac1 mCherry variant",
+  "colloquialName": "SCP-BD-pFastBac1",
+  "collection": "antibody-scaffolds",
+  "vector": "pFastBac1",
+  "resistance": "Spec",
+  "tags": "mCherry",
+  "codonOpt": "Insect",
+  "description": "Sculpin binding domain subcloned into pFastBac1 with a C-terminal GGSGGSGGS-mCherry tag.",
+  "geneFeatures": "Sculpin binding domain, mCherry tag, GGSGGSGGS linker.",
+  "orderedBy": "Postdoc A",
+  "orderNumber": "DEMO-000066-O",
+  "sequences": {
+    "aaSequence": "MLCDQDCAGSIHGSAHNMQWVPRNGKSKPDWYPFYISPAQNHNYTEVRGQICLLDVWCDMIKWQTPEQSMIVFVDYFVDCPVCSQRGQLISCGEVLPTASDMETVRWEWFIQRMFNCCCNGALQIVWVVNGPFHGKLFDGCVCDKFTCNQSRSIQHIDLIWQVQYMNTRVQYKFLCGRGGSGGSGGSGSHHHHHH*"
+  }
+}

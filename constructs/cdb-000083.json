@@ -1,0 +1,23 @@
+{
+  "uid": "cdb-000083",
+  "schemaVersion": 4,
+  "id": "FR10",
+  "name": "Petrichor fluorescent sensor — pFastBac1 FLAG variant",
+  "colloquialName": "PTC-FS-pFastBac1",
+  "collection": "fluorescent-reporters",
+  "location": {
+    "position": "A3"
+  },
+  "vector": "pFastBac1",
+  "resistance": "Cm",
+  "tags": "FLAG",
+  "codonOpt": "Insect",
+  "description": "Petrichor fluorescent sensor subcloned into pFastBac1 with a C-terminal GGSGGSGGS-FLAG tag.",
+  "geneFeatures": "Petrichor fluorescent sensor, FLAG tag, GGSGGSGGS linker.",
+  "snapgeneNotes": "SnapGene map regenerated for the demo (synthetic).",
+  "orderedBy": "Core Facility",
+  "orderNumber": "DEMO-000078-A",
+  "sequences": {
+    "aaSequence": "MYCFVSHCTYLYAFGRTRVFCFPMIPHAGFMNVQHDSVAYQGLERHYLASNAEMAWSLEACYPHVMFRDPAPVVSRHCGENMKPQEIMGFGLDGFLAAWQVAFPVFIWTTPKVLKFVQGNYPWATHDGQCHTKLERAFDHPHASAAVTPLDNGNLWTILKPTPRVVIQLCVEYQIDMKLSTHVASYCHATWQKSAWEGNGLITNNRFDFAAHTWTSSCCHYDPVHPPKINNMFCYGLNHTMPSRVMMKFEPNMKMLQGGSGGSGGSGSHHHHHH*"
+  }
+}

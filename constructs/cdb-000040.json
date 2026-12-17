@@ -1,0 +1,20 @@
+{
+  "uid": "cdb-000040",
+  "schemaVersion": 4,
+  "id": "EZ14",
+  "name": "Sarpin toxin-like domain — pcDNA3.1 Strep-II variant",
+  "colloquialName": "SRP-TX-pcDNA31",
+  "collection": "enzyme-engineering",
+  "vector": "pcDNA3.1",
+  "resistance": "Amp",
+  "tags": "Strep-II",
+  "codonOpt": "Human",
+  "description": "Sarpin toxin-like domain subcloned into pcDNA3.1 with a C-terminal GGGGS-Strep-II tag.",
+  "geneFeatures": "Sarpin toxin-like domain, Strep-II tag, GGGGS linker.",
+  "mutations": "",
+  "orderedBy": "Lab Manager",
+  "orderNumber": "DEMO-000037-L",
+  "sequences": {
+    "aaSequence": "MGGSNTCRTWADNTVGTEWDWMDPLDFFETKCGIHWKELTWGDQVDHFDWDGAWGKKSFGDPVYTSVVHYGNCVHCMWNIQTRRSDCMPPMNQRTQTSIDHRCQKPVVDNLDYPKSIDKIGTKTAKQGHIEPMSADRAEIFIGMKVQTHYWTISMKAFMHAGGGGSGSHHHHHH*"
+  }
+}

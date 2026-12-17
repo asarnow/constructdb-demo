@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000020",
+  "schemaVersion": 4,
+  "id": "RE06",
+  "name": "Vestigo nanocage scaffold I3-09 — pET28a HA variant",
+  "colloquialName": "VST-I309-pET28a",
+  "collection": "receptor-ectodomains",
+  "vector": "pET28a",
+  "resistance": "Kan",
+  "tags": "HA",
+  "codonOpt": "E. coli",
+  "description": "Vestigo nanocage scaffold I3-09 subcloned into pET28a with a C-terminal GGGGS-HA tag.",
+  "geneFeatures": "Vestigo nanocage scaffold I3-09, HA tag, GGGGS linker.",
+  "orderedBy": "Summer Intern",
+  "orderNumber": "DEMO-000019-T",
+  "sequences": {
+    "aaSequence": "MEATAEPQWFICHPWPHSHLVCVECCYQKWHGCNHEISFGVLQNMMNVLRMDCVNHKVIVIQYDDMMIMAHLNVITGQKHGAINQDKCRYTTFDANPVAREPHRISYVGAVMRCDKQHYYIVNCCEPSIFDMINQARLRIHDWPMHWKERNKSNTQEGRDPDMEIKKCQLYIVGEFIPVREEGYTQVDYIKSCLPSNMTVLIRCEIPHWKAYAQVFCNGWICHHVDNYKYALGYILGFIKARKMCEKPIQGGSGSHHHHHHHH*"
+  }
+}

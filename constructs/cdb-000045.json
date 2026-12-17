@@ -1,0 +1,26 @@
+{
+  "uid": "cdb-000045",
+  "schemaVersion": 4,
+  "id": "RE13",
+  "name": "Brivexin decoy receptor — pcDNA3.1 Myc variant",
+  "colloquialName": "BRV-DEC-pcDNA31",
+  "collection": "receptor-ectodomains",
+  "location": {
+    "position": "B2"
+  },
+  "previousLocations": [
+    "1A 07",
+    "4C12"
+  ],
+  "vector": "pcDNA3.1",
+  "resistance": "Amp",
+  "tags": "Myc",
+  "codonOpt": "Human",
+  "description": "Brivexin decoy receptor subcloned into pcDNA3.1 with a C-terminal GGS-Myc tag.",
+  "geneFeatures": "Brivexin decoy receptor, Myc tag, GGS linker.",
+  "orderedBy": "Core Facility",
+  "orderNumber": "DEMO-000042-Q",
+  "sequences": {
+    "aaSequence": "MNRQELFHSVKSFSRPQVGIPMQWCMDEVMRNANLFMYVQIEDRKEKSIIEGKACIVESPKTWPFFNRYPQQDLQMRRTTSDVGRQMDPPNQSWTEIPQPHSMPNNRQCTVWYDTGASFFLHRDQKIRDDGSNHAISESTTWERQACLAVIYVKWGPEWSHQLVHIVIRTFRIKPLAYFNHGGSGSHHHHHH*"
+  }
+}

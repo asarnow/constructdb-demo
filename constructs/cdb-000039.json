@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000039",
+  "schemaVersion": 4,
+  "id": "MT09",
+  "name": "Chalgosome membrane anchor — pFastBac1 His6 variant",
+  "colloquialName": "CHG-ANC-pFastBac1",
+  "collection": "membrane-transporters",
+  "vector": "pFastBac1",
+  "resistance": "Cm",
+  "tags": "His6",
+  "codonOpt": "Insect",
+  "description": "Chalgosome membrane anchor subcloned into pFastBac1 with a C-terminal GGSGGS-His6 tag.",
+  "geneFeatures": "Chalgosome membrane anchor, His6 tag, GGSGGS linker.",
+  "orderedBy": "Postdoc A",
+  "orderNumber": "DEMO-000036-K",
+  "sequences": {
+    "aaSequence": "MNFKWREHKDMHSEIYSSLAQEPCHWAAWQSQVHDMNQNEYQKFSVMTERYQFSKYVQIWINRRGAYAECKQMNQKYVSFGQTIYCQMWHYMDEFTRIMQVLTIQGCQHLHFVMALMFLTVMMPYKDFSACCWAKHTGVYAKDDNNKRAGIPEREHRPIHAYGCKFYQMIWTEVCENFNMILIQYQTFMGTPDVHVEYHAYSEHNQSWVEHGLKQQRAWQGWKDDWRQPPWKDQSWTLVTTNLTPWMDEFRNHCNMLQQCKPKFLTNLVADLPFCGIPKCELQEGRVHCFMADQIQYRSSDGGSGGSGSHHHHHH*"
+  }
+}

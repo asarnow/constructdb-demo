@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000005",
+  "schemaVersion": 4,
+  "id": "MT04",
+  "name": "Umbraline channel subunit — pMAL-c5X mCherry variant",
+  "colloquialName": "UMB-1-pMALc5X",
+  "collection": "membrane-transporters",
+  "vector": "pMAL-c5X",
+  "resistance": "Spec",
+  "tags": "mCherry",
+  "codonOpt": "E. coli",
+  "description": "Umbraline channel subunit subcloned into pMAL-c5X with a C-terminal GGS-mCherry tag.",
+  "geneFeatures": "Umbraline channel subunit, mCherry tag, GGS linker.",
+  "orderedBy": "Postdoc A",
+  "orderNumber": "DEMO-000005-F",
+  "sequences": {
+    "aaSequence": "MLMEFTLQPFPYSSVGSHTKCHLLEMYSRHFQHTRMYPLYPSREIKCPNAWGMATARRWHWWRYASQSRLCARCQSGCRQCYNSKIHIHFSDPFWPLNHFNCDMGYQFNIRAHYPVQQMAWRYQADQGIPYFEKLHTMQHQQERQYTHEAIVSEMQQYKMFWEKAMKCSMSSSWHLCRHCYEFNFLAVHMEDVDGGSGSHHHHHH*"
+  }
+}

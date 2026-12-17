@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000006",
+  "schemaVersion": 4,
+  "id": "MT05",
+  "name": "Umbraline channel subunit — pcDNA3.1 mCherry variant",
+  "colloquialName": "UMB-1-pcDNA31",
+  "collection": "membrane-transporters",
+  "vector": "pcDNA3.1",
+  "resistance": "Amp",
+  "tags": "mCherry",
+  "codonOpt": "Human",
+  "description": "Umbraline channel subunit subcloned into pcDNA3.1 with a C-terminal GGS-mCherry tag.",
+  "geneFeatures": "Umbraline channel subunit, mCherry tag, GGS linker.",
+  "orderedBy": "Grad Student A",
+  "orderNumber": "DEMO-000006-G",
+  "sequences": {
+    "aaSequence": "MAQIYGMTAQCKFKNGCSVQGMAILRTVAYHQAVKPDADTPVPKTFTNRGNDAGWNWVSVPPKAIADPTEFIMGFEQAPNQHSTLNYEYVWYYTTWQQGYWGCWQVWQYCDKIKNGYYCMYECGCINVHAGNSTGDHNARWGMYLQLCNASILQHLPDTVRMMHASSMTARHIWKMSDPVIACDPFDTFQKKKNCMDKVLRDNEQMMMTHWTPMSLWKPIFWKLEWYLTCLQSGGSGSHHHHHH*"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000069",
+  "schemaVersion": 4,
+  "id": "RE21",
+  "name": "Ophrys receptor fragment — pFastBac1 GST variant",
+  "colloquialName": "OPH-RF-pFastBac1",
+  "collection": "receptor-ectodomains",
+  "location": {
+    "position": "C5"
+  },
+  "vector": "pFastBac1",
+  "resistance": "Amp",
+  "tags": "GST",
+  "codonOpt": "Insect",
+  "description": "Ophrys receptor fragment subcloned into pFastBac1 with a C-terminal GGSGGS-GST tag.",
+  "geneFeatures": "Ophrys receptor fragment, GST tag, GGSGGS linker.",
+  "orderedBy": "Summer Intern",
+  "orderNumber": "DEMO-000064-M"
+}

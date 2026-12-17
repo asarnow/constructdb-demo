@@ -1,0 +1,16 @@
+{
+  "uid": "cdb-000058",
+  "schemaVersion": 4,
+  "id": "AS06",
+  "name": "Odaline VHH-like scaffold — pFastBac1 His6 variant",
+  "colloquialName": "ODL-VHH-pFastBac1",
+  "collection": "antibody-scaffolds",
+  "vector": "pFastBac1",
+  "resistance": "Cm",
+  "tags": "His6",
+  "codonOpt": "Insect",
+  "description": "Odaline VHH-like scaffold subcloned into pFastBac1 with a C-terminal GGGGS-His6 tag.",
+  "geneFeatures": "Odaline VHH-like scaffold, His6 tag, GGGGS linker.",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000054-C"
+}

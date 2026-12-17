@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000030",
+  "schemaVersion": 4,
+  "id": "EZ09",
+  "name": "Talvexin protease domain — pcDNA3.1 His6 variant",
+  "colloquialName": "TLV-PRO-pcDNA31",
+  "collection": "enzyme-engineering",
+  "vector": "pcDNA3.1",
+  "resistance": "Cm",
+  "tags": "His6",
+  "codonOpt": "Human",
+  "description": "Talvexin protease domain subcloned into pcDNA3.1 with a C-terminal GS-His6 tag.",
+  "geneFeatures": "Talvexin protease domain, His6 tag, GS linker.",
+  "orderedBy": "Postdoc B",
+  "orderNumber": "DEMO-000028-C",
+  "sequences": {
+    "aaSequence": "MMFQGTHRSYWMLTAMCVWRKQRLIPFYEKNMGWIPIDALQQESGPRQFPPYAFCTVWQVWGAIRALEKYQWCLEMMIPMSVICHPDVYHKQQIHECINCLIIIAWQAYPWFTKSFHSMNQSLDDYWHSSYFMYGKMHCHCHTNMPCFTKGDAYFKPNEMGSGSHHHHHH*"
+  }
+}

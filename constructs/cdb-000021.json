@@ -1,0 +1,22 @@
+{
+  "uid": "cdb-000021",
+  "schemaVersion": 4,
+  "id": "FR01",
+  "name": "Halcyra fluorescent reporter — pET28a MBP variant",
+  "colloquialName": "HLC-FR1-pET28a",
+  "collection": "fluorescent-reporters",
+  "location": {
+    "position": "2E 14"
+  },
+  "vector": "pET28a",
+  "resistance": "Kan",
+  "tags": "MBP",
+  "codonOpt": "E. coli",
+  "description": "Halcyra fluorescent reporter subcloned into pET28a with a C-terminal GGSGGS-MBP tag.",
+  "geneFeatures": "Halcyra fluorescent reporter, MBP tag, GGSGGS linker.",
+  "orderedBy": "Grad Student B",
+  "orderNumber": "DEMO-000020-U",
+  "sequences": {
+    "aaSequence": "MADTMNECMTVEKPHMQVTAHFLIMEHLYHICVQRTPAQFCAVTFFQWMIPMFYYICLNCFVKQRFDHECMNVNIDWTSNYYLTVPDCITAFSAGVHKKKKDHKEYCIVICKCSQLDELHAHRIMVVDHRRQYSNNDMPQIHYIPIGLWDWIFRCLLGYMQYADPWHACSAHRGLVDPKFNQLGVADEVPNHHEPRKYERVANFLPKCACDMDFCTPREGHLWRKGIKGLATMNACLRVMNQQMQFCYGGGWHICEPYLGGSGGSGSHHHHHH*"
+  }
+}

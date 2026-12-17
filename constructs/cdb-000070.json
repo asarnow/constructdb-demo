@@ -1,0 +1,19 @@
+{
+  "uid": "cdb-000070",
+  "schemaVersion": 4,
+  "id": "AS10",
+  "name": "Sculpin binding domain — pcDNA3.1 FLAG variant",
+  "colloquialName": "SCP-BD-pcDNA31",
+  "collection": "antibody-scaffolds",
+  "vector": "pcDNA3.1",
+  "resistance": "Amp",
+  "tags": "FLAG",
+  "codonOpt": "Human",
+  "description": "Sculpin binding domain subcloned into pcDNA3.1 with a C-terminal GGS-FLAG tag. Chimeric fusion construct assembled for a surface-display screen.",
+  "geneFeatures": "Sculpin binding domain, FLAG tag, GGS linker.",
+  "orderedBy": "Postdoc A",
+  "orderNumber": "DEMO-000065-N",
+  "sequences": {
+    "aaSequence": "MWKLECFIYETAWDCMYDGVQGPKIEGASRANANEIPRSHFGYFQYYNRVMYGEMQGYCLDIDHWEMVCAVPRCTYNDQLEAADTEALPCLGWILSLPGPEPKYLCGHLMFAVGEESIRLLWLMWAMMFVDRSLWRENYWGKEKPTMFWYPNTHSMYYQNCHDKFVHPYTCIGWCEAHSCVSCCMEIWPPGWCWTYSCCKYKMDFTQRSQRPGANHGWPGAQGVYRRGGSGSHHHHHH*"
+  }
+}

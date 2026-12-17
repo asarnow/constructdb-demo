@@ -1,0 +1,16 @@
+{
+  "uid": "cdb-000092",
+  "schemaVersion": 4,
+  "id": "EZ25",
+  "name": "Larkspur enzyme variant — pET21b mCherry variant",
+  "colloquialName": "LRK-VAR-pET21b",
+  "collection": "enzyme-engineering",
+  "vector": "pET21b",
+  "resistance": "Cm",
+  "tags": "mCherry",
+  "codonOpt": "E. coli",
+  "description": "Larkspur enzyme variant subcloned into pET21b with a C-terminal GGGGS-mCherry tag.",
+  "geneFeatures": "Larkspur enzyme variant, mCherry tag, GGGGS linker.",
+  "orderedBy": "Lab Manager",
+  "orderNumber": "DEMO-000085-H"
+}
