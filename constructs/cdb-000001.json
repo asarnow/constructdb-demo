@@ -5,6 +5,9 @@
   "name": "Zephyrin transporter ZT-3 — pET28a His6 variant",
   "colloquialName": "ZT-3-pET28a",
   "collection": "membrane-transporters",
+  "location": {
+    "position": "A19"
+  },
   "vector": "pET28a",
   "resistance": "Cm",
   "tags": "His6",
